@@ -13,7 +13,7 @@ DiverMix 在兼容的 LoRA 专家池上执行免训练路由与组合。每条�
 
 ### 在第二台服务器运行
 
-先使用对这个私有仓库有读取权限的 GitHub 凭证。可用 HTTPS 登录，也可为新服务器配置对应账号的 SSH 密钥。
+仓库可直接克隆。需要从新服务器推送改动时，请使用具备写权限的 GitHub 账号，通过 HTTPS 登录或配置 SSH 密钥。
 
 ```bash
 git clone https://github.com/huangshd26/DiverMix.git
