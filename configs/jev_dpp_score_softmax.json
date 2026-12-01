@@ -1,0 +1,13 @@
+{
+  "algorithm": "jev-choice-parameter-dpp-b095-legacy-score-softmax-v1",
+  "rho": 16.0,
+  "eta": 1.0,
+  "beta": 0.95,
+  "score_source": "reports/choice_dpp_b095_score1200_gpu1_crn",
+  "score_target": "original conditional unique responsibility; cached unchanged",
+  "weight_temperature": 1.0,
+  "mapping": "softmax of original raw Score / T",
+  "uniform_blending": false,
+  "parameter_norm_scaling": false,
+  "api_calls": 0
+}

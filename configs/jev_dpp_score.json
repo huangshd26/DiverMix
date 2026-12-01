@@ -1,0 +1,23 @@
+{
+  "algorithm": "jev-choice-parameter-dpp-b095-score-v1",
+  "choice_root": "reports/jev_choice_replaced20_v2_openrouter1200",
+  "parameter_root": "reports/parameter_dpp_v1",
+  "equal_reference_root": "reports/choice_dpp_b095_equal1200_crn",
+  "rho": 16.0,
+  "eta": 1.0,
+  "beta": 0.95,
+  "membership": "DPP only; forward Cholesky greedy plus strict add/delete/1-swap",
+  "score": {
+    "rubric": "original conditional responsibility 0..4",
+    "normalization": "s_i / sum_selected(s)",
+    "zero": "keep DPP member with coefficient zero",
+    "all_zero": "same-set equal fallback",
+    "noul": false,
+    "deletion_rescoring": false
+  },
+  "composition": "native sum_i w_i B_i A_i; rank concatenation; fusion=False",
+  "provider": "OpenRouter",
+  "base_url": "https://openrouter.ai/api",
+  "model": "typesafe/jev-1.14",
+  "long_context": true
+}

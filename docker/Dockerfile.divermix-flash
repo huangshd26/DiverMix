@@ -1,0 +1,12 @@
+FROM python:3.12.10-slim-bookworm
+RUN apt-get update && apt-get install -y --no-install-recommends gcc libc6-dev libgomp1 \
+    && rm -rf /var/lib/apt/lists/*
+RUN python -m pip install --no-cache-dir torch==2.7.1 --index-url https://download.pytorch.org/whl/cu118 \
+    && python -m pip install --no-cache-dir --no-deps torchvision==0.22.1+cpu --index-url https://download.pytorch.org/whl/cpu \
+    && python -m pip install --no-cache-dir numpy==2.5.3 transformers==5.17.0 safetensors==0.8.0 \
+        accelerate==1.15.0 huggingface-hub==1.33.0 Pillow==12.3.0 einops==0.8.2 \
+    && python -m pip install --no-cache-dir --no-deps fla-core==0.5.2 flash-linear-attention==0.5.2
+ENV TOKENIZERS_PARALLELISM=false OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 \
+    FLA_TRIL_PRECISION=ieee FLA_DISABLE_BACKEND_DISPATCH=1 \
+    HF_HUB_DISABLE_TELEMETRY=1 PYTHONDONTWRITEBYTECODE=1
+WORKDIR /workspace

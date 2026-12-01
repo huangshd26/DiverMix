@@ -1,0 +1,263 @@
+{
+  "passed": true,
+  "kernel_sha256": "430cc0c4cdaa8da6205fc927ec33c953ce57c85ae3fa07e604f9aa731dd5d3b4",
+  "gram_sha256": "0405e2fe36830d3e8654965a3dfc69d0f305b62fe41640fe8cd89049af5a1cc6",
+  "norms_sha256": "87540f934bdaebf5fbd275d003307804e5ed8934e3b7c2629e0fd50fb7668574",
+  "protocol_sha256": "c9fc54570a50f17b70f7b9ad12314b7b77c023c9d3b3803c337eba2e95d19165",
+  "modules": 64,
+  "experts": 193,
+  "minimum_eigenvalue": 0.1504823286314624,
+  "maximum_eigenvalue": 24.75303152249797,
+  "symmetry_max_error": 0.0,
+  "diagonal_max_error": 2.220446049250313e-16,
+  "anchor_indices": [
+    0,
+    1,
+    3,
+    35,
+    81,
+    89,
+    95,
+    114,
+    138,
+    141,
+    155
+  ],
+  "anchor_gram_relative_error_max": 4.080023485274244e-08,
+  "anchor_kernel_error_max": 1.9509740489809246e-08,
+  "offdiagonal": {
+    "min": -0.0022240242750790756,
+    "median": 0.08049983342317535,
+    "max": 0.84622746511356
+  },
+  "norm_ratio_max_min": 22.71743089752208,
+  "top_similar_pairs": [
+    [
+      0.84622746511356,
+      "expert_058",
+      "expert_055"
+    ],
+    [
+      0.7538522998987464,
+      "expert_142",
+      "expert_140"
+    ],
+    [
+      0.7464299828586423,
+      "expert_141",
+      "expert_139"
+    ],
+    [
+      0.7365477698009095,
+      "expert_128",
+      "expert_120"
+    ],
+    [
+      0.7149329565984484,
+      "expert_215",
+      "expert_212"
+    ],
+    [
+      0.7146384743684447,
+      "expert_189",
+      "expert_187"
+    ],
+    [
+      0.7118010049990601,
+      "expert_216",
+      "expert_212"
+    ],
+    [
+      0.7101122865981415,
+      "expert_174",
+      "expert_172"
+    ],
+    [
+      0.7057174708170981,
+      "expert_127",
+      "expert_119"
+    ],
+    [
+      0.6961816695664922,
+      "expert_135",
+      "expert_133"
+    ],
+    [
+      0.6937660016637108,
+      "expert_125",
+      "expert_120"
+    ],
+    [
+      0.6881760105643451,
+      "expert_144",
+      "expert_143"
+    ],
+    [
+      0.686844408851309,
+      "expert_176",
+      "expert_174"
+    ],
+    [
+      0.6862893604407861,
+      "expert_226",
+      "expert_225"
+    ],
+    [
+      0.6848121799370743,
+      "expert_129",
+      "expert_121"
+    ],
+    [
+      0.6844601561002777,
+      "expert_044",
+      "expert_039"
+    ],
+    [
+      0.6824280711365651,
+      "expert_226",
+      "expert_223"
+    ],
+    [
+      0.6817440849907239,
+      "expert_216",
+      "expert_214"
+    ],
+    [
+      0.6779013089979976,
+      "expert_128",
+      "expert_125"
+    ],
+    [
+      0.6730628072771878,
+      "expert_216",
+      "expert_215"
+    ],
+    [
+      0.6700961686556177,
+      "expert_182",
+      "expert_177"
+    ],
+    [
+      0.6674516770047189,
+      "expert_175",
+      "expert_173"
+    ],
+    [
+      0.6670754686225946,
+      "expert_131",
+      "expert_125"
+    ],
+    [
+      0.6667136428561329,
+      "expert_195",
+      "expert_193"
+    ],
+    [
+      0.6661768935005836,
+      "expert_225",
+      "expert_223"
+    ],
+    [
+      0.6661080078293333,
+      "expert_047",
+      "expert_040"
+    ],
+    [
+      0.6640358987602482,
+      "expert_130",
+      "expert_124"
+    ],
+    [
+      0.6638751944568999,
+      "expert_215",
+      "expert_214"
+    ],
+    [
+      0.6624134991939558,
+      "expert_188",
+      "expert_187"
+    ],
+    [
+      0.6617237850143745,
+      "expert_216",
+      "expert_213"
+    ]
+  ],
+  "sketches": [
+    {
+      "dim": 8,
+      "seed": 0,
+      "file": "sketch_kernel_d8_s0.npy",
+      "sha256": "e4932d560be643351ed2b97526273f71d83fd8bc975ebcf5050227fa43f2e334",
+      "mean_absolute_error": 0.02435975648245862,
+      "max_absolute_error": 0.12712709297194053
+    },
+    {
+      "dim": 8,
+      "seed": 1,
+      "file": "sketch_kernel_d8_s1.npy",
+      "sha256": "59ad87de5febfc6699a61b0463b50cfdeb21f31ed05076611d2b86127cd8f53d",
+      "mean_absolute_error": 0.026595616908260265,
+      "max_absolute_error": 0.14947311770142338
+    },
+    {
+      "dim": 8,
+      "seed": 2,
+      "file": "sketch_kernel_d8_s2.npy",
+      "sha256": "ce5dd9b4c9f1a5b378d537f78e8070d0761ca9b26f2b88af2876e254d872e56f",
+      "mean_absolute_error": 0.02521750495108098,
+      "max_absolute_error": 0.13755117090681798
+    },
+    {
+      "dim": 16,
+      "seed": 0,
+      "file": "sketch_kernel_d16_s0.npy",
+      "sha256": "aa30b32e7e61542b294024d00e8f819f6facddf262d2247dd9f73c77d764ab2d",
+      "mean_absolute_error": 0.015833234917623992,
+      "max_absolute_error": 0.09663674539832856
+    },
+    {
+      "dim": 16,
+      "seed": 1,
+      "file": "sketch_kernel_d16_s1.npy",
+      "sha256": "c2b211fd8669745f2d8a6f02797fe8e2fac6fef5a7aa448654d14b26c356effd",
+      "mean_absolute_error": 0.01583453161321461,
+      "max_absolute_error": 0.08572708926956973
+    },
+    {
+      "dim": 16,
+      "seed": 2,
+      "file": "sketch_kernel_d16_s2.npy",
+      "sha256": "f712d0f329cca7adcbad6aac6153943b257900e5fad7799b45ffc2699dbe23be",
+      "mean_absolute_error": 0.015554445011874961,
+      "max_absolute_error": 0.08253541165725126
+    },
+    {
+      "dim": 32,
+      "seed": 0,
+      "file": "sketch_kernel_d32_s0.npy",
+      "sha256": "1d5a1e8b942f1f44a38135c0b5986670e279ec1c4f813145c28a53d9aec8e0a8",
+      "mean_absolute_error": 0.010418835140688263,
+      "max_absolute_error": 0.059368209446351475
+    },
+    {
+      "dim": 32,
+      "seed": 1,
+      "file": "sketch_kernel_d32_s1.npy",
+      "sha256": "845a59ed806469c903f8906cf074a4ab97125179370bfffad5cc1ef4162cb315",
+      "mean_absolute_error": 0.011361348393054341,
+      "max_absolute_error": 0.06346309360454921
+    },
+    {
+      "dim": 32,
+      "seed": 2,
+      "file": "sketch_kernel_d32_s2.npy",
+      "sha256": "42ba9a9a944a1428e45babf6e0a571bc340e65f0f3f2ef7c31798ac0fc13c4b9",
+      "mean_absolute_error": 0.010614147990047687,
+      "max_absolute_error": 0.05836889455046791
+    }
+  ],
+  "seconds": 12.87277364730835,
+  "extra_online_base_forwards": 0,
+  "api_calls": 0
+}

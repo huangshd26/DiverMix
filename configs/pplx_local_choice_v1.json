@@ -1,0 +1,44 @@
+{
+  "version": "pplx-flash-native-choice-v1",
+  "model": "pplx-decider-flash-v1.2",
+  "base_url": "http://127.0.0.1:8009",
+  "checkpoint": "models/pplx-decider-flash-v1.2",
+  "cache_root": "cache/pplx_choice/v1",
+  "provider": {
+    "name": "perplexity-native",
+    "repo": "perplexity-ai/pplx-decider-flash-v1.2",
+    "revision": "9ff7cf9838e59df461c276b7699d56b244d2af58",
+    "image_id": "sha256:d732512a4500058cbb5ca626260e8a7e627eecb65162d03c7d9c6953fc4a86f9",
+    "container_name": "jev-pplx-decider-flash-native"
+  },
+  "expected_model_info": {
+    "name": "pplx-decider-flash-v1.2",
+    "repo": "perplexity-ai/pplx-decider-flash-v1.2",
+    "revision": "9ff7cf9838e59df461c276b7699d56b244d2af58",
+    "device": "cuda",
+    "dtype": "bfloat16",
+    "temperature": 1.5539092221462472,
+    "max_length": 65536,
+    "max_options": 255,
+    "truncate": false,
+    "fast": false,
+    "attention_mode": "noncausal_full_attention",
+    "torch": "2.7.1+cu118",
+    "transformers": "5.17.0",
+    "model_manifest_sha256": "9e48e122da0e847300d41f40c7c45d2e0916e457364c125b8325e55c395698c8"
+  },
+  "artifact_sha256": {
+    "models/pplx-decider-flash-v1.2/source/src/pplx_decider/model.py": "ab5f42bd051d9e04cb9266e378d96dd72684c7a7f074efd9fc5117508e3dee91",
+    "models/pplx-decider-flash-v1.2/source/src/pplx_decider/protocol.py": "b29d7a50d7214bd42397f8d3ddd5b5706cb8da2b257e175bf89b5a8da455d6a0",
+    "models/pplx-decider-flash-v1.2/source/src/pplx_decider/types.py": "3de3e545d81692346f65c0f4ff9843952696a12f7b357cf6a5d0e8545badff8a",
+    "models/pplx-decider-flash-v1.2/decision_config.json": "6d59a4e66f459596cad6f3ff932c635e379f1dc1c49819357869de8abe01722f",
+    "models/pplx-decider-flash-v1.2/joint_config.json": "ecc88efc2a8ebd81ddf93f7d722e35b2829fd7526b5ce754db53395aa49fb510",
+    "models/pplx-decider-flash-v1.2/tokenizer.json": "6f32ce20dc35f57a7f9ad1eac03525bd7d30f9df8cea6507e958279cc3657706",
+    "deploy/pplx_decider/server.py": "04bb649443d53ea9576b1004439889a8f98348d32717137049509be673522606",
+    "models/pplx-decider-flash-v1.2/download_manifest.json": "9e48e122da0e847300d41f40c7c45d2e0916e457364c125b8325e55c395698c8",
+    "scripts/pplx_choice_router.py": "c5bdc61be963e52679e7f368004d5fb896919228fec2e120076f87dc4890bdb1",
+    "reports/parameter_dpp_v1/parameter_kernel.npy": "430cc0c4cdaa8da6205fc927ec33c953ce57c85ae3fa07e604f9aa731dd5d3b4",
+    "reports/parameter_dpp_v1/adapter_registry.json": "1a3e6ea5aed75cbfe4cde877c432735800546d0392c7206629cf784253a66382",
+    "reports/jev_frozen_kernel075_full20_v3/question.json": "7095b456b65957a8afdf17634b6e265550bee8ab9aac6fe2cc1a97cdbee2202b"
+  }
+}

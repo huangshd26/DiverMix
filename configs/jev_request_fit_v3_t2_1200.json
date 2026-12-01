@@ -1,0 +1,14 @@
+{
+  "method": "jev_choice_dpp_request_fit_v3_softmax_t2_crn",
+  "score_source": "reports/choice_dpp_request_fit_v3_1200_crn",
+  "weight_temperature": 2.0,
+  "changed_only": "softmax temperature from1 to2",
+  "new_score_api_calls": 0,
+  "rho": 16.0,
+  "eta": 1.0,
+  "beta": 0.95,
+  "delete_experts": false,
+  "uniform_blending": false,
+  "expert_norm_division": false,
+  "same_generation_sampling_and_scoring": true
+}

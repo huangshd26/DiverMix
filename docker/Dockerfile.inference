@@ -1,0 +1,6 @@
+FROM pytorch/pytorch:2.5.1-cuda12.1-cudnn9-runtime
+COPY docker/requirements-inference.txt /tmp/requirements-inference.txt
+RUN python -m pip install --no-cache-dir -r /tmp/requirements-inference.txt \
+    && python -c "import torch, transformers, peft, accelerate; print(torch.__version__, transformers.__version__, peft.__version__, accelerate.__version__)"
+WORKDIR /workspace
+ENV HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 TOKENIZERS_PARALLELISM=false OMP_NUM_THREADS=4

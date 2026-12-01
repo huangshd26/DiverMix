@@ -1,0 +1,125 @@
+{
+  "version": "jev-choice-dpp-kernel-tw075-v1",
+  "status": "frozen",
+  "approved_by": "user",
+  "approved_date": "2026-11-09",
+  "pipeline": [
+    "frozen_jev_choice",
+    "quality_floor_parameter_dpp",
+    "kernel_conditional_weights_tw075",
+    "native_mixture"
+  ],
+  "pool": {
+    "adapters": 193,
+    "base": "models/Llama-3.1-8B",
+    "rank": 16,
+    "alpha": 16,
+    "modules": "32 layers q_proj/v_proj; 64 modules",
+    "pool_sha256": "2c4b58b16378ecc94dc3143c4ade9eca6185c8328e64055e989e20cca2104036",
+    "cards_sha256": "c6a813ad4d0842ebc60c413cfadbc6afa92b244229dc3bbc95a10c92da2fe74e"
+  },
+  "choice": {
+    "source": "reports/kernel_weight_t075_1200_crn/choices.json",
+    "candidate_support": "p_i > 0",
+    "policy": "all193 original probabilities; drop exactlyzero computation only; no Top-k cutoff, threshold or renormalization; no groups or representative substitution"
+  },
+  "kernel": {
+    "route": "B: exact effective-update Gram from low-rank factors",
+    "path": "reports/parameter_dpp_v1/parameter_kernel.npy",
+    "registry": "reports/parameter_dpp_v1/adapter_registry.json",
+    "normalization": "K_ij=G_ij/sqrt(G_ii G_jj)",
+    "diagonal": 1
+  },
+  "selection": {
+    "rho": 16.0,
+    "eta": 1.0,
+    "beta": 0.95,
+    "quality_squared": "16*(0.05+0.95*(p_i/p_max))",
+    "p_max_scope": "all193 Choice probabilities",
+    "map": "forward Cholesky greedy then strict add/delete/1-swap",
+    "improvement_tolerance": "log1p(1e-10)",
+    "fixed_top_k": false
+  },
+  "weights": {
+    "variant": "kernel_only",
+    "temperature": 0.75,
+    "novelty": "nu_i=1/(inv(K_S))_ii",
+    "inclusion": "pi_i=nu_i/(1+nu_i)",
+    "formula": "w_i=softmax(log(pi_i)/0.75)",
+    "implementation": "scripts/kernel_weight_temperature.py:coefficients",
+    "choice_probability_multiplier": false,
+    "score_inputs": false,
+    "score_api_calls": 0,
+    "noul_calls": 0,
+    "uniform_blending": false,
+    "delete_experts": false,
+    "expert_norm_division": false,
+    "positive_normalized": true,
+    "scope": "one request-level vector shared by all target layers/tokens"
+  },
+  "composition": {
+    "formula": "W_m=W0_m+sum_i w_i*(alpha_i/r_i)*B_i,m*A_i,m",
+    "fusion": false,
+    "precision": {
+      "base": "BF16",
+      "generation_lora": "BF16",
+      "router_weights": "original FP32",
+      "router_arithmetic": "FP32"
+    },
+    "preserve_native_update_magnitude": true
+  },
+  "evidence": {
+    "root": "reports/kernel_weight_t075_1200_crn",
+    "method": "jev_choice_dpp_kernel_tw075_crn",
+    "protocol_sha256": "2d8362bab40c388f2112d0ac9a497be63b68dbe55148060fba05feec21e24409",
+    "requests": 1200,
+    "families": 20,
+    "metrics": {
+      "macro": 0.5718333333333333,
+      "same_source": 0.6263888888888889,
+      "bbh": 0.49,
+      "families": {
+        "adversarial_qa": 0.24666666666666667,
+        "amazon_polarity": 0.94,
+        "bbh.boolean_expressions": 0.62,
+        "bbh.causal_judgement": 0.56,
+        "bbh.disambiguation_qa": 0.5,
+        "bbh.formal_fallacies": 0.42,
+        "bbh.logical_deduction_three_objects": 0.5,
+        "bbh.navigate": 0.48,
+        "bbh.web_of_lies": 0.42,
+        "bbh.word_sorting": 0.42,
+        "dbpedia_14": 0.96,
+        "dream": 0.86,
+        "duorc": 0.23,
+        "qasc": 0.78,
+        "quail": 0.68,
+        "quoref": 0.56,
+        "race": 0.8,
+        "ropes": 0.68,
+        "social_i_qa": 0.62,
+        "web_questions": 0.16
+      }
+    },
+    "single_seed": true,
+    "historically_reused_requests": true,
+    "independent_generalization_confirmed": false
+  },
+  "reproduction": {
+    "generation": {
+      "input_max_tokens": 2048,
+      "max_new_tokens": 256,
+      "do_sample": true,
+      "temperature": 0.6,
+      "top_p": 0.9,
+      "top_k": 50,
+      "eos_token_id": 128001
+    },
+    "rng": "Per-request CPU/CUDA RNG restored to frozen beta1 equal reference; seed0, CUDA offset reconstructed from actual reference stream and verified at all24 task boundaries",
+    "inference_image": "sha256:29d592e813ac9739788f678c85e8da3344a784f5a661765adef061b672e78ecb",
+    "analysis_image": "sha256:3383d8db9a3c51e397b09fc4f94ff76d6a74967b5c730bb319d94e12a97785f7"
+  },
+  "change_policy": "New method version/output and explicit authorization for changes; preserve historical protocols and artifacts",
+  "freeze_manifest": "reports/jev_choice_dpp_kernel_tw075_v1_freeze/manifest.json",
+  "verification_command": "OPENBLAS_NUM_THREADS=2 python3 scripts/verify_jev_final_method.py --verify"
+}

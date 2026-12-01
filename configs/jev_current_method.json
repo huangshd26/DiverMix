@@ -1,0 +1,7 @@
+{
+  "method_version": "jev-choice-dpp-kernel-tw075-v1",
+  "profile": "configs/jev_choice_dpp_kernel_tw075_v1.json",
+  "status": "frozen",
+  "approved_date": "2026-11-09",
+  "freeze_manifest": "reports/jev_choice_dpp_kernel_tw075_v1_freeze/manifest.json"
+}

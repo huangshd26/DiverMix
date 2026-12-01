@@ -1,0 +1,19 @@
+{
+  "algorithm": "jev-choice-parameter-dpp-b095-legacy-temperature-ablation-v1",
+  "score_source": "reports/choice_dpp_b095_score1200_gpu1_crn",
+  "score_target": "unchanged conditional unique responsibility",
+  "rho": 16.0,
+  "eta": 1.0,
+  "beta": 0.95,
+  "uniform_blending": false,
+  "parameter_norm_scaling": false,
+  "api_calls": 0,
+  "arms": {
+    "t15": {
+      "weight_temperature": 1.5
+    },
+    "t20": {
+      "weight_temperature": 2.0
+    }
+  }
+}

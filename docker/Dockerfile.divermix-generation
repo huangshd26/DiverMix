@@ -1,0 +1,9 @@
+FROM python:3.12.10-slim-bookworm
+RUN apt-get update && apt-get install -y --no-install-recommends libgomp1 \
+    && rm -rf /var/lib/apt/lists/*
+RUN python -m pip install --no-cache-dir torch==2.7.1 --index-url https://download.pytorch.org/whl/cu118 \
+    && python -m pip install --no-cache-dir numpy==1.26.4 transformers==4.54.0 safetensors==0.8.0 \
+        accelerate==1.9.0 huggingface-hub==0.36.2 typesafe-sdk==0.7.5
+ENV TOKENIZERS_PARALLELISM=false OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 \
+    HF_HUB_DISABLE_TELEMETRY=1 PYTHONDONTWRITEBYTECODE=1
+WORKDIR /workspace

@@ -1,0 +1,24 @@
+{
+  "method_id": "jev-choice-floor-dpp-single-target-relevance-v5",
+  "status": "experimental_candidate_not_default",
+  "selection": {"rho": 16.0, "eta": 1.0, "beta": 0.95, "score_changes_membership": false},
+  "score": {
+    "rubric": [
+      "No apparent relevance to the task requested.",
+      "Weak or indirect relevance to the task requested.",
+      "Moderate relevance to the task requested.",
+      "Strong relevance to the task requested.",
+      "Direct and very strong relevance to the task requested."
+    ],
+    "instructions": "How relevant are the target expert's declared capabilities to accomplishing the task in the original request? Assess overall task-capability relevance using the full request and full public description. Topic overlap or the mere question-answer form is insufficient for strong relevance. Do not assume undeclared capabilities, assess uniqueness, penalize overlap, or allocate a fixed score budget. Use the same complete 0-4 rubric for every target.",
+    "context": "original request and one full public expert description only",
+    "scalar": "raw continuous API score in [0,4]",
+    "request_analysis": "none",
+    "per_expert_ceiling": null,
+    "confidence_weighting": false
+  },
+  "weights": {"mapping": "softmax(raw Score/T)", "default_temperature": 2.0, "delete_experts": false, "uniform_blending": false, "expert_norm_division": false},
+  "generation": {"mixture": "native sum(w_i DeltaW_i)", "weights_shared_across_layers_and_tokens": true},
+  "cache": {"reuse_old_scores": false, "new_payload_and_protocol_namespace": true},
+  "limitations": ["Declared relevance is not a calibrated correctness probability or optimal parameter coefficient.", "No per-expert generation or utility intervention is used."]
+}

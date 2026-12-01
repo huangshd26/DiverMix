@@ -1,0 +1,774 @@
+{
+  "expert_000": {
+    "expert_id": "expert_000",
+    "description": "Operation: Answer a reading-comprehension question by extracting information from a passage.\nInputs: Passage text and a question whose answer occurs in the passage.\nOutput: Answer text from the passage.\n\nPublic task dataset/subset: adversarial_qa/dbert\n\nPublic template name: answer_the_following_q\n\nPublic-template input instruction (unrendered placeholders):\nGiven the following passage\n\n\"{{context}}\",\n\nanswer the following question. Note that the answer is present within the text.\n\nQuestion: {{question}}\n\nPublic-template output expression (unrendered placeholders):\n{{answers.text | choice}}"
+  },
+  "expert_001": {
+    "expert_id": "expert_001",
+    "description": "Operation: Answer a reading-comprehension question by extracting information from a passage.\nInputs: Passage text and a question whose answer occurs in the passage.\nOutput: Answer text from the passage.\n\nPublic task dataset/subset: adversarial_qa/dbert\n\nPublic template name: based_on\n\nPublic-template input instruction (unrendered placeholders):\nExtract the answer to the question from the following context.\nQuestion: {{question}}\nContext: {{context}}\n\nPublic-template output expression (unrendered placeholders):\n{{answers.text | choice}}"
+  },
+  "expert_002": {
+    "expert_id": "expert_002",
+    "description": "Operation: Generate a reading-comprehension question about a passage.\nInputs: Passage text.\nOutput: A question about the passage.\n\nPublic task dataset/subset: adversarial_qa/dbert\n\nPublic template name: generate_question\n\nPublic-template input instruction (unrendered placeholders):\nI want to test the ability of students to read a passage and answer questions about it. Could you please come up with a good question for the passage \"{{context}}\"?\n\nPublic-template output expression (unrendered placeholders):\n{{question}}"
+  },
+  "expert_003": {
+    "expert_id": "expert_003",
+    "description": "Operation: Answer a reading-comprehension question by extracting information from a passage.\nInputs: Passage text and a question whose answer occurs in the passage.\nOutput: Answer text from the passage.\n\nPublic task dataset/subset: adversarial_qa/dbert\n\nPublic template name: question_context_answer\n\nPublic-template input instruction (unrendered placeholders):\nQuestion: \"{{question}}\"\n\nContext: \"{{context}}\"\n\nAnswer:\n\nPublic-template output expression (unrendered placeholders):\n{{answers.text | choice}}"
+  },
+  "expert_004": {
+    "expert_id": "expert_004",
+    "description": "Operation: Answer a reading-comprehension question by extracting information from a passage.\nInputs: Passage text and a question whose answer occurs in the passage.\nOutput: Answer text from the passage.\n\nPublic task dataset/subset: adversarial_qa/dbert\n\nPublic template name: tell_what_it_is\n\nPublic-template input instruction (unrendered placeholders):\nI know that the answer to the question \"{{question}}\" is in \"{{context}}\". Can you tell me what it is?\n\nPublic-template output expression (unrendered placeholders):\n{{answers.text | choice}}"
+  },
+  "expert_005": {
+    "expert_id": "expert_005",
+    "description": "Operation: Answer a reading-comprehension question by extracting information from a passage.\nInputs: Passage text and a question whose answer occurs in the passage.\nOutput: Answer text from the passage.\n\nPublic task dataset/subset: adversarial_qa/dbidaf\n\nPublic template name: answer_the_following_q\n\nPublic-template input instruction (unrendered placeholders):\nGiven the following passage\n\n\"{{context}}\",\n\nanswer the following question. Note that the answer is present within the text.\n\nQuestion: {{question}}\n\nPublic-template output expression (unrendered placeholders):\n{{answers.text | choice}}"
+  },
+  "expert_006": {
+    "expert_id": "expert_006",
+    "description": "Operation: Answer a reading-comprehension question by extracting information from a passage.\nInputs: Passage text and a question whose answer occurs in the passage.\nOutput: Answer text from the passage.\n\nPublic task dataset/subset: adversarial_qa/dbidaf\n\nPublic template name: based_on\n\nPublic-template input instruction (unrendered placeholders):\nExtract the answer to the question from the following context.\nQuestion: {{question}}\nContext: {{context}}\n\nPublic-template output expression (unrendered placeholders):\n{{answers.text | choice}}"
+  },
+  "expert_007": {
+    "expert_id": "expert_007",
+    "description": "Operation: Generate a reading-comprehension question about a passage.\nInputs: Passage text.\nOutput: A question about the passage.\n\nPublic task dataset/subset: adversarial_qa/dbidaf\n\nPublic template name: generate_question\n\nPublic-template input instruction (unrendered placeholders):\nI want to test the ability of students to read a passage and answer questions about it. Could you please come up with a good question for the passage \"{{context}}\"?\n\nPublic-template output expression (unrendered placeholders):\n{{question}}"
+  },
+  "expert_008": {
+    "expert_id": "expert_008",
+    "description": "Operation: Answer a reading-comprehension question by extracting information from a passage.\nInputs: Passage text and a question whose answer occurs in the passage.\nOutput: Answer text from the passage.\n\nPublic task dataset/subset: adversarial_qa/dbidaf\n\nPublic template name: question_context_answer\n\nPublic-template input instruction (unrendered placeholders):\nQuestion: \"{{question}}\"\n\nContext: \"{{context}}\"\n\nAnswer:\n\nPublic-template output expression (unrendered placeholders):\n{{answers.text | choice}}"
+  },
+  "expert_009": {
+    "expert_id": "expert_009",
+    "description": "Operation: Answer a reading-comprehension question by extracting information from a passage.\nInputs: Passage text and a question whose answer occurs in the passage.\nOutput: Answer text from the passage.\n\nPublic task dataset/subset: adversarial_qa/dbidaf\n\nPublic template name: tell_what_it_is\n\nPublic-template input instruction (unrendered placeholders):\nI know that the answer to the question \"{{question}}\" is in \"{{context}}\". Can you tell me what it is?\n\nPublic-template output expression (unrendered placeholders):\n{{answers.text | choice}}"
+  },
+  "expert_010": {
+    "expert_id": "expert_010",
+    "description": "Operation: Answer a reading-comprehension question by extracting information from a passage.\nInputs: Passage text and a question whose answer occurs in the passage.\nOutput: Answer text from the passage.\n\nPublic task dataset/subset: adversarial_qa/droberta\n\nPublic template name: answer_the_following_q\n\nPublic-template input instruction (unrendered placeholders):\nGiven the following passage\n\n\"{{context}}\",\n\nanswer the following question. Note that the answer is present within the text.\n\nQuestion: {{question}}\n\nPublic-template output expression (unrendered placeholders):\n{{answers.text | choice}}"
+  },
+  "expert_011": {
+    "expert_id": "expert_011",
+    "description": "Operation: Answer a reading-comprehension question by extracting information from a passage.\nInputs: Passage text and a question whose answer occurs in the passage.\nOutput: Answer text from the passage.\n\nPublic task dataset/subset: adversarial_qa/droberta\n\nPublic template name: based_on\n\nPublic-template input instruction (unrendered placeholders):\nExtract the answer to the question from the following context.\nQuestion: {{question}}\nContext: {{context}}\n\nPublic-template output expression (unrendered placeholders):\n{{answers.text | choice}}"
+  },
+  "expert_012": {
+    "expert_id": "expert_012",
+    "description": "Operation: Generate a reading-comprehension question about a passage.\nInputs: Passage text.\nOutput: A question about the passage.\n\nPublic task dataset/subset: adversarial_qa/droberta\n\nPublic template name: generate_question\n\nPublic-template input instruction (unrendered placeholders):\nI want to test the ability of students to read a passage and answer questions about it. Could you please come up with a good question for the passage \"{{context}}\"?\n\nPublic-template output expression (unrendered placeholders):\n{{question}}"
+  },
+  "expert_013": {
+    "expert_id": "expert_013",
+    "description": "Operation: Answer a reading-comprehension question by extracting information from a passage.\nInputs: Passage text and a question whose answer occurs in the passage.\nOutput: Answer text from the passage.\n\nPublic task dataset/subset: adversarial_qa/droberta\n\nPublic template name: question_context_answer\n\nPublic-template input instruction (unrendered placeholders):\nQuestion: \"{{question}}\"\n\nContext: \"{{context}}\"\n\nAnswer:\n\nPublic-template output expression (unrendered placeholders):\n{{answers.text | choice}}"
+  },
+  "expert_014": {
+    "expert_id": "expert_014",
+    "description": "Operation: Answer a reading-comprehension question by extracting information from a passage.\nInputs: Passage text and a question whose answer occurs in the passage.\nOutput: Answer text from the passage.\n\nPublic task dataset/subset: adversarial_qa/droberta\n\nPublic template name: tell_what_it_is\n\nPublic-template input instruction (unrendered placeholders):\nI know that the answer to the question \"{{question}}\" is in \"{{context}}\". Can you tell me what it is?\n\nPublic-template output expression (unrendered placeholders):\n{{answers.text | choice}}"
+  },
+  "expert_019": {
+    "expert_id": "expert_019",
+    "description": "Operation: Decide whether a product review is positive.\nInputs: Product review text and review title.\nOutput: One label: No, Yes.\n\nPublic task dataset/subset: amazon_polarity\n\nPublic template name: Is_this_product_review_positive\n\nPublic-template input instruction (unrendered placeholders):\nIs this product review positive?\nTitle: {{title}}\nReview: {{content}}\nAnswer:\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[label]}}\n\nPublic-template answer choices: No ||| Yes"
+  },
+  "expert_020": {
+    "expert_id": "expert_020",
+    "description": "Operation: Classify a product review as negative or positive.\nInputs: Product review text and review title.\nOutput: One label: Negative, Positive.\n\nPublic task dataset/subset: amazon_polarity\n\nPublic template name: Is_this_review\n\nPublic-template input instruction (unrendered placeholders):\nTitle: {{title}}\nReview: {{content}}\nIs the review positive or negative?\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[label]}}\n\nPublic-template answer choices: Negative ||| Positive"
+  },
+  "expert_021": {
+    "expert_id": "expert_021",
+    "description": "Operation: Decide whether a product review is negative.\nInputs: Product review text and review title.\nOutput: One label: Yes, No.\n\nPublic task dataset/subset: amazon_polarity\n\nPublic template name: Is_this_review_negative\n\nPublic-template input instruction (unrendered placeholders):\nTitle: {{title}}\nReview: {{content}}\nIs this product review negative?\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[label]}}\n\nPublic-template answer choices: Yes ||| No"
+  },
+  "expert_022": {
+    "expert_id": "expert_022",
+    "description": "Operation: Decide whether a reviewer recommends a product.\nInputs: Product review text.\nOutput: One label: No, Yes.\n\nPublic task dataset/subset: amazon_polarity\n\nPublic template name: User_recommend_this_product\n\nPublic-template input instruction (unrendered placeholders):\nBased on this review, would the user recommend this product?\n===\nReview: {{content}}\nAnswer:\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[label]}}\n\nPublic-template answer choices: No ||| Yes"
+  },
+  "expert_023": {
+    "expert_id": "expert_023",
+    "description": "Operation: Classify the sentiment conveyed by a product review.\nInputs: Product review text and review title.\nOutput: One label: Negative, Positive.\n\nPublic task dataset/subset: amazon_polarity\n\nPublic template name: convey_negative_or_positive_sentiment\n\nPublic-template input instruction (unrendered placeholders):\nTitle: {{title}}\nReview: {{content}}\nDoes this product review convey a negative or positive sentiment?\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[label]}}\n\nPublic-template answer choices: Negative ||| Positive"
+  },
+  "expert_024": {
+    "expert_id": "expert_024",
+    "description": "Operation: Classify whether a review depicts a product in a flattering light.\nInputs: Product review text and review title.\nOutput: One label: unflattering, flattering.\n\nPublic task dataset/subset: amazon_polarity\n\nPublic template name: flattering_or_not\n\nPublic-template input instruction (unrendered placeholders):\nTitle: {{title}}\nProduct review: {{content}}\nWould you say this review depicts the product in a {{answer_choices[1]}} or {{answer_choices[0]}} light?\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[label]}}\n\nPublic-template answer choices: unflattering ||| flattering"
+  },
+  "expert_025": {
+    "expert_id": "expert_025",
+    "description": "Operation: Classify the tone of a product review.\nInputs: Product review text and review title.\nOutput: One label: Negative, Positive.\n\nPublic task dataset/subset: amazon_polarity\n\nPublic template name: negative_or_positive_tone\n\nPublic-template input instruction (unrendered placeholders):\nIs there a negative or positive tone to this product review?\n===\nTitle: {{title}}\nReview: {{content}}\nAnswer:\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[label]}}\n\nPublic-template answer choices: Negative ||| Positive"
+  },
+  "expert_026": {
+    "expert_id": "expert_026",
+    "description": "Operation: Classify whether a product reviewer is satisfied.\nInputs: Product review text and review title.\nOutput: One label: dissatisfied, satisfied.\n\nPublic task dataset/subset: amazon_polarity\n\nPublic template name: user_satisfied\n\nPublic-template input instruction (unrendered placeholders):\nHere is a review left by a customer on a product. Would you say he was {{answer_choices[1]}} or {{answer_choices[0]}}?\nTitle: {{title}}\nReview: {{content}}\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[label]}}\n\nPublic-template answer choices: dissatisfied ||| satisfied"
+  },
+  "expert_027": {
+    "expert_id": "expert_027",
+    "description": "Operation: Classify whether a review increases or decreases purchase inclination.\nInputs: Product review text and review title.\nOutput: One label: decrease, increase.\n\nPublic task dataset/subset: amazon_polarity\n\nPublic template name: would_you_buy\n\nPublic-template input instruction (unrendered placeholders):\nYou are considering whether to buy a product. You look at the reviews. Would the following review {{answer_choices[0]}} or {{answer_choices[1]}} the chances of you buying the product?\nReview title: {{title}}\nProduct review: {{content}}\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[label]}}\n\nPublic-template answer choices: decrease ||| increase"
+  },
+  "expert_031": {
+    "expert_id": "expert_031",
+    "description": "Operation: Estimate app recommendation strength from a review.\nInputs: App review text.\nOutput: One label: Not at all, No, Maybe, Yes, Definitely.\n\nPublic task dataset/subset: app_reviews\n\nPublic template name: categorize_rating_using_review\n\nPublic-template input instruction (unrendered placeholders):\nGiven this review: \"{{review}}\"\nWould you recommend this app to a friend? {{answer_choices[0]}}, {{answer_choices[1]}}, {{answer_choices[2]}}, {{answer_choices[3]}}, or {{answer_choices[4]}}?\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[star-1]}}\n\nPublic-template answer choices: Not at all ||| No ||| Maybe ||| Yes ||| Definitely"
+  },
+  "expert_032": {
+    "expert_id": "expert_032",
+    "description": "Operation: Estimate a one-to-five rating from an app review.\nInputs: App review text.\nOutput: An integer rating from 1 to 5, lowest to highest.\n\nPublic task dataset/subset: app_reviews\n\nPublic template name: convert_to_rating\n\nPublic-template input instruction (unrendered placeholders):\nOn a scale of 1-5 (with 1 being least favorable and 5 being most favorable), how would you rate this review? \"{{review}}\"\n\nPublic-template output expression (unrendered placeholders):\n{{star}}"
+  },
+  "expert_033": {
+    "expert_id": "expert_033",
+    "description": "Operation: Estimate a star rating from an app review.\nInputs: App review text.\nOutput: One to five star symbols: ★, ★★, ★★★, ★★★★, ★★★★★.\n\nPublic task dataset/subset: app_reviews\n\nPublic template name: convert_to_star_rating\n\nPublic-template input instruction (unrendered placeholders):\nWhat would be the ★-rating of this review (★ being the lowest and ★★★★★ being the highest)? \"{{review}}\"\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[star-1]}}\n\nPublic-template answer choices: ★ ||| ★★ ||| ★★★ ||| ★★★★ ||| ★★★★★"
+  },
+  "expert_034": {
+    "expert_id": "expert_034",
+    "description": "Operation: Generate an app review with a specified star rating.\nInputs: App package name and desired star rating from 1 to 5.\nOutput: Review text expressing the requested rating.\n\nPublic task dataset/subset: app_reviews\n\nPublic template name: generate_review\n\nPublic-template input instruction (unrendered placeholders):\nGenerate a {{star}}-star review (1 being lowest and 5 being highest) about an app with package {{package_name}}.\n\nPublic-template output expression (unrendered placeholders):\n{{review}}"
+  },
+  "expert_037": {
+    "expert_id": "expert_037",
+    "description": "Operation: Explain why a supplied answer fits a commonsense question.\nInputs: Question, possible answers, and the answer to be explained.\nOutput: A natural-language commonsense explanation.\n\nPublic task dataset/subset: cos_e/v1.11\n\nPublic template name: aligned_with_common_sense\n\nPublic-template input instruction (unrendered placeholders):\nHere's a question and a few possible answers: \n\nQ: {{ question }}\nPossible A: {{ choices | join(\", \") }}\n\nWhy is \"{{answer}}\" an answer aligned with human common sense?\n\nPublic-template output expression (unrendered placeholders):\n{{ abstractive_explanation }}"
+  },
+  "expert_038": {
+    "expert_id": "expert_038",
+    "description": "Operation: Select a commonsense answer to a multiple-choice question.\nInputs: Question and five answer choices.\nOutput: An option letter A, B, C, D or E.\n\nPublic task dataset/subset: cos_e/v1.11\n\nPublic template name: description_question_option_id\n\nPublic-template input instruction (unrendered placeholders):\nPick the option in line with common sense to answer the question.\nQuestion: {{ question }}\nOptions:\n{% for k in range(choices | length) %}\n{{'. '.join([answer_choices[k], choices[k]])}}\n{% endfor %}\n\nPublic-template output expression (unrendered placeholders):\n{{ answer_choices[choices.index(answer)] }}\n\nPublic-template answer choices: A ||| B ||| C ||| D ||| E"
+  },
+  "expert_039": {
+    "expert_id": "expert_039",
+    "description": "Operation: Select a commonsense answer to a multiple-choice question.\nInputs: Question and five answer choices.\nOutput: The selected option text.\n\nPublic task dataset/subset: cos_e/v1.11\n\nPublic template name: description_question_option_text\n\nPublic-template input instruction (unrendered placeholders):\nPick the option in line with common sense to answer the question.\nQuestions: {{ question }}\nOptions:\n- {{ answer_choices | join(\"\\n- \") }}\n\nPublic-template output expression (unrendered placeholders):\n{{ answer }}\n\nPublic-template answer choices: {{ choices | join(\"|||\") }}"
+  },
+  "expert_040": {
+    "expert_id": "expert_040",
+    "description": "Operation: Explain why a supplied answer fits a commonsense question.\nInputs: Question, possible answers, and the answer to be explained.\nOutput: A natural-language commonsense explanation.\n\nPublic task dataset/subset: cos_e/v1.11\n\nPublic template name: explain_why_human\n\nPublic-template input instruction (unrendered placeholders):\nQuestion: {{ question }}\nOptions:\n- {{ choices | join(\"\\n- \") }}\n\nExplain why a human would choose \"{{answer}}\" to answer the question above:\n\nPublic-template output expression (unrendered placeholders):\n{{ abstractive_explanation }}"
+  },
+  "expert_041": {
+    "expert_id": "expert_041",
+    "description": "Operation: Explain why a supplied answer fits a commonsense question.\nInputs: Question, possible answers, and the answer to be explained.\nOutput: A natural-language commonsense explanation.\n\nPublic task dataset/subset: cos_e/v1.11\n\nPublic template name: generate_explanation_given_text\n\nPublic-template input instruction (unrendered placeholders):\nQuestion: {{ question }}\nOptions:\n- {{ choices | join(\"\\n- \") }}\n\nThe answer is \"{{ answer }}\" because\n\nPublic-template output expression (unrendered placeholders):\n{{ abstractive_explanation }}"
+  },
+  "expert_042": {
+    "expert_id": "expert_042",
+    "description": "Operation: Explain why a supplied answer fits a commonsense question.\nInputs: Question, possible answers, and the answer to be explained.\nOutput: A natural-language commonsense explanation.\n\nPublic task dataset/subset: cos_e/v1.11\n\nPublic template name: i_think\n\nPublic-template input instruction (unrendered placeholders):\nHere's a question: {{ question }}\n\nHere are possible answers to this question:\n- {{ choices | join(\"\\n- \") }}\n\nI believe the correct choice is \"{{answer}}\", here's why:\n\nPublic-template output expression (unrendered placeholders):\n{{ abstractive_explanation }}"
+  },
+  "expert_043": {
+    "expert_id": "expert_043",
+    "description": "Operation: Select a commonsense answer to a multiple-choice question.\nInputs: Question and five answer choices.\nOutput: An option letter A, B, C, D or E.\n\nPublic task dataset/subset: cos_e/v1.11\n\nPublic template name: question_description_option_id\n\nPublic-template input instruction (unrendered placeholders):\n{{ question }}\nChoose the most suitable option to answer the above question.\nOptions：\n{% for k in range(choices | length) %}\n{{'. '.join([answer_choices[k], choices[k]])}}\n{% endfor %}\n\nPublic-template output expression (unrendered placeholders):\n{{ answer_choices[choices.index(answer)] }}\n\nPublic-template answer choices: A ||| B ||| C ||| D ||| E"
+  },
+  "expert_044": {
+    "expert_id": "expert_044",
+    "description": "Operation: Select a commonsense answer to a multiple-choice question.\nInputs: Question and five answer choices.\nOutput: The selected option text.\n\nPublic task dataset/subset: cos_e/v1.11\n\nPublic template name: question_description_option_text\n\nPublic-template input instruction (unrendered placeholders):\n{{ question }}\nChoose the most suitable option to answer the above question.\nOptions:\n- {{ answer_choices | join(\"\\n- \") }}\n\nPublic-template output expression (unrendered placeholders):\n{{ answer }}\n\nPublic-template answer choices: {{ choices | join(\"|||\") }}"
+  },
+  "expert_045": {
+    "expert_id": "expert_045",
+    "description": "Operation: Select a commonsense answer to a multiple-choice question.\nInputs: Question and five answer choices.\nOutput: An option letter A, B, C, D or E.\n\nPublic task dataset/subset: cos_e/v1.11\n\nPublic template name: question_option_description_id\n\nPublic-template input instruction (unrendered placeholders):\n{{ question }}\n{% for k in range(choices | length) %}\n{{'. '.join([answer_choices[k], choices[k]])}}\n{% endfor %}\nThe best answer is\n\nPublic-template output expression (unrendered placeholders):\n{{ answer_choices[choices.index(answer)] }}\n\nPublic-template answer choices: A ||| B ||| C ||| D ||| E"
+  },
+  "expert_046": {
+    "expert_id": "expert_046",
+    "description": "Operation: Select a commonsense answer to a multiple-choice question.\nInputs: Question and five answer choices.\nOutput: The selected option text.\n\nPublic task dataset/subset: cos_e/v1.11\n\nPublic template name: question_option_description_text\n\nPublic-template input instruction (unrendered placeholders):\n{{ question }}\n- {{ answer_choices | join(\"\\n- \") }}\n\nThe best answer is\n\nPublic-template output expression (unrendered placeholders):\n{{ answer }}\n\nPublic-template answer choices: {{ choices | join(\"|||\") }}"
+  },
+  "expert_047": {
+    "expert_id": "expert_047",
+    "description": "Operation: Explain why a supplied answer fits a commonsense question.\nInputs: Question, possible answers, and the answer to be explained.\nOutput: A natural-language commonsense explanation.\n\nPublic task dataset/subset: cos_e/v1.11\n\nPublic template name: rationale\n\nPublic-template input instruction (unrendered placeholders):\nQuestion: {{question}}\n\nChoices: \n- {{ choices | join(\"\\n- \") }}\n\nThe rationale to choose \"{{answer}}\" as the answer is that:\n\nPublic-template output expression (unrendered placeholders):\n{{abstractive_explanation}}"
+  },
+  "expert_049": {
+    "expert_id": "expert_049",
+    "description": "Operation: Classify an entity into a DBpedia category.\nInputs: Entity title and description.\nOutput: One category: Company, Educational Institution, Artist, Athlete, Office Holder, Mean Of Transportation, Building, Natural Place, Village, Animal, Plant, Album, Film, Written Work.\n\nPublic task dataset/subset: dbpedia_14\n\nPublic template name: given_a_choice_of_categories \n\nPublic-template input instruction (unrendered placeholders):\n{{title}} - {{content}} Given a choice of categories {{\"company, educational institution, artist, athlete, office holder, mean of transportation, building, natural place, village, animal, plant, album, film or written work\"}}, the text refers to which one?\n\nPublic-template output expression (unrendered placeholders):\n{{ answer_choices[label] }}\n\nPublic-template answer choices: Company ||| Educational Institution ||| Artist ||| Athlete ||| Office Holder ||| Mean Of Transportation ||| Building ||| Natural Place ||| Village ||| Animal ||| Plant ||| Album ||| Film ||| Written Work"
+  },
+  "expert_050": {
+    "expert_id": "expert_050",
+    "description": "Operation: Classify an entity into a DBpedia category.\nInputs: Entity title.\nOutput: One category: Company, Educational Institution, Artist, Athlete, Office Holder, Mean Of Transportation, Building, Natural Place, Village, Animal, Plant, Album, Film, Written Work.\n\nPublic task dataset/subset: dbpedia_14\n\nPublic template name: given_a_list_of_category_what_does_the_title_belong_to\n\nPublic-template input instruction (unrendered placeholders):\n\"{{title}}\", given a list of categories: {{\"company, educational institution, artist, athlete, office holder, mean of transportation, building, natural place, village, animal, plant, album, film or written work\"}}, what category does the title belong to?\n\nPublic-template output expression (unrendered placeholders):\n{{ answer_choices[label] }}\n\nPublic-template answer choices: Company ||| Educational Institution ||| Artist ||| Athlete ||| Office Holder ||| Mean Of Transportation ||| Building ||| Natural Place ||| Village ||| Animal ||| Plant ||| Album ||| Film ||| Written Work"
+  },
+  "expert_051": {
+    "expert_id": "expert_051",
+    "description": "Operation: Classify an entity into a DBpedia category.\nInputs: Entity description.\nOutput: One category: Company, Educational Institution, Artist, Athlete, Office Holder, Mean Of Transportation, Building, Natural Place, Village, Animal, Plant, Album, Film, Written Work.\n\nPublic task dataset/subset: dbpedia_14\n\nPublic template name: given_list_what_category_does_the_paragraph_belong_to\n\nPublic-template input instruction (unrendered placeholders):\n{{content}} Given a list of categories: {{\"company, educational institution, artist, athlete, office holder, mean of transportation, building, natural place, village, animal, plant, album, film or written work\"}}, what category does the paragraph belong to?\n\nPublic-template output expression (unrendered placeholders):\n{{ answer_choices[label] }}\n\nPublic-template answer choices: Company ||| Educational Institution ||| Artist ||| Athlete ||| Office Holder ||| Mean Of Transportation ||| Building ||| Natural Place ||| Village ||| Animal ||| Plant ||| Album ||| Film ||| Written Work"
+  },
+  "expert_052": {
+    "expert_id": "expert_052",
+    "description": "Operation: Classify an entity into a DBpedia category.\nInputs: Entity title and description.\nOutput: One category: Company, Educational Institution, Artist, Athlete, Office Holder, Mean Of Transportation, Building, Natural Place, Village, Animal, Plant, Album, Film, Written Work.\n\nPublic task dataset/subset: dbpedia_14\n\nPublic template name: pick_one_category_for_the_following_text\n\nPublic-template input instruction (unrendered placeholders):\nPick one category for the following text. The options are - {{\"company, educational institution, artist, athlete, office holder, mean of transportation, building, natural place, village, animal, plant, album, film or written work\"}}. {{title}} - {{content}}\n\nPublic-template output expression (unrendered placeholders):\n{{ answer_choices[label] }}\n\nPublic-template answer choices: Company ||| Educational Institution ||| Artist ||| Athlete ||| Office Holder ||| Mean Of Transportation ||| Building ||| Natural Place ||| Village ||| Animal ||| Plant ||| Album ||| Film ||| Written Work"
+  },
+  "expert_054": {
+    "expert_id": "expert_054",
+    "description": "Operation: Generate a conversation consistent with a question and answer.\nInputs: A question and its supplied answer.\nOutput: Conversation text.\n\nPublic task dataset/subset: dream\n\nPublic template name: answer-to-dialogue\n\nPublic-template input instruction (unrendered placeholders):\nGiven the question \"{{question}}\" and the answer \"{{answer}}\", write a conversation that might have happened.\n\nPublic-template output expression (unrendered placeholders):\n{{dialogue | join(\"\\n\\n\")}}"
+  },
+  "expert_055": {
+    "expert_id": "expert_055",
+    "description": "Operation: Answer a multiple-choice question about a dialogue.\nInputs: Dialogue, question and three answer choices.\nOutput: The selected answer text.\n\nPublic task dataset/subset: dream\n\nPublic template name: baseline\n\nPublic-template input instruction (unrendered placeholders):\nDialogue:\n\n{{dialogue | join(\"\\n\\n\")}}\n\nQuestion: {{question}} \n\n- {{answer_choices[0]}}\n\n- {{answer_choices[1]}}\n\n- {{answer_choices[2]}}\n\nPublic-template output expression (unrendered placeholders):\n{{answer}}\n\nPublic-template answer choices: {{choice | join(\"|||\")}}"
+  },
+  "expert_056": {
+    "expert_id": "expert_056",
+    "description": "Operation: Infer a preceding utterance from the rest of a conversation.\nInputs: Conversation with its first utterance omitted.\nOutput: The missing first utterance.\n\nPublic task dataset/subset: dream\n\nPublic template name: generate-first-utterance\n\nPublic-template input instruction (unrendered placeholders):\n{{dialogue[1:] | join(\"\\n\\n\")}}\n\nWhat was said before this conversation?\n\nPublic-template output expression (unrendered placeholders):\n{{dialogue[0]}}"
+  },
+  "expert_057": {
+    "expert_id": "expert_057",
+    "description": "Operation: Continue a conversation with its last utterance.\nInputs: Conversation prefix.\nOutput: The next utterance.\n\nPublic task dataset/subset: dream\n\nPublic template name: generate-last-utterance\n\nPublic-template input instruction (unrendered placeholders):\nRead the below conversation.\n\n{{dialogue[:-1] | join(\"\\n\\n\")}}\n\nWhat would the listener say?\n\nPublic-template output expression (unrendered placeholders):\n{{dialogue[-1]}}"
+  },
+  "expert_058": {
+    "expert_id": "expert_058",
+    "description": "Operation: Answer a multiple-choice question about a dialogue.\nInputs: Dialogue, question and three answer choices.\nOutput: The selected answer text.\n\nPublic task dataset/subset: dream\n\nPublic template name: read_the_following_conversation_and_answer_the_question\n\nPublic-template input instruction (unrendered placeholders):\nRead the following conversation and answer the question.\n\n{{dialogue | join(\"\\n\\n\")}}\n\nQuestion: {{question}} \n\n- {{answer_choices[0]}}\n\n- {{answer_choices[1]}}\n\n- {{answer_choices[2]}}\n\nPublic-template output expression (unrendered placeholders):\n{{answer}}\n\nPublic-template answer choices: {{choice | join(\"|||\")}}"
+  },
+  "expert_060": {
+    "expert_id": "expert_060",
+    "description": "Operation: Answer a question using a movie plot, with an explicit unanswerable response.\nInputs: Movie title, plot and question.\nOutput: Answer text; for an unanswerable question, 'No answer'.\n\nPublic task dataset/subset: duorc/ParaphraseRC\n\nPublic template name: answer_question\n\nPublic-template input instruction (unrendered placeholders):\nPlease answer the following question about this movie plot. If it's un-answerable, please output \"{{\"No answer\"}}\".\n\nQuestion: {{question}}\nMovie plot title: {{title}}\nMovie plot: {{plot}}\n\nPublic-template output expression (unrendered placeholders):\n{% if no_answer %}\nNo answer\n{% else %}\n{{answers | choice }}\n{% endif %}"
+  },
+  "expert_061": {
+    "expert_id": "expert_061",
+    "description": "Operation: Generate a movie plot around a supplied question-answer pair.\nInputs: Question and its supplied answer.\nOutput: Movie plot text.\n\nPublic task dataset/subset: duorc/ParaphraseRC\n\nPublic template name: build_story_around_qa\n\nPublic-template input instruction (unrendered placeholders):\n{% if no_answer == false%}\nBuild a movie plot around this: {{ question }} {{answers|choice}}\n\nPublic-template output expression (unrendered placeholders):\n{{ plot }}\n{% endif %}"
+  },
+  "expert_062": {
+    "expert_id": "expert_062",
+    "description": "Operation: Answer a question using a movie plot, with an explicit unanswerable response.\nInputs: Movie title, plot and question.\nOutput: Answer text; for an unanswerable question, \"No I can't\".\n\nPublic task dataset/subset: duorc/ParaphraseRC\n\nPublic template name: decide_worth_it\n\nPublic-template input instruction (unrendered placeholders):\nI am trying to decide whether it's worth it to invest in this film proposal. Can you help me answer a few questions? If you can't, please say \"{{\"No I can't\"}}\".\n\nQuestion: {{question}}\nMovie title: {{title}}\nMovie plot: {{plot}}\n\nPublic-template output expression (unrendered placeholders):\n{% if no_answer %}\nNo I can't\n{% else %}\n{{answers|choice}}\n{% endif %}"
+  },
+  "expert_063": {
+    "expert_id": "expert_063",
+    "description": "Operation: Answer a question using a movie plot, with an explicit unanswerable response.\nInputs: Movie title, plot and question.\nOutput: Answer text; for an unanswerable question, \"Can't answer\".\n\nPublic task dataset/subset: duorc/ParaphraseRC\n\nPublic template name: extract_answer\n\nPublic-template input instruction (unrendered placeholders):\nExtract the answer to the following question from the movie plot. If the question isn't answerable, please output \"{{\"Can't answer\"}}\".\nQuestion: {{question}}\nTitle: {{title}}\nMovie plot: {{plot}}\n\nPublic-template output expression (unrendered placeholders):\n{% if no_answer %}\nCan't answer\n{% else %}\n{{answers | choice }}\n{% endif %}"
+  },
+  "expert_064": {
+    "expert_id": "expert_064",
+    "description": "Operation: Generate a question about a movie plot.\nInputs: Movie plot.\nOutput: A question about the plot.\n\nPublic task dataset/subset: duorc/ParaphraseRC\n\nPublic template name: generate_question\n\nPublic-template input instruction (unrendered placeholders):\nGenerate a question about the following movie plot: {{ plot }}\n\nPublic-template output expression (unrendered placeholders):\n{{ question }}"
+  },
+  "expert_065": {
+    "expert_id": "expert_065",
+    "description": "Operation: Generate a movie-plot question with a supplied answer.\nInputs: Movie plot and desired answer.\nOutput: A question whose answer is the supplied text.\n\nPublic task dataset/subset: duorc/ParaphraseRC\n\nPublic template name: generate_question_by_answer\n\nPublic-template input instruction (unrendered placeholders):\n{% if no_answer == false%}\nGenerate a question that has the following answer: \n{{answers|choice}} \nfor the following movie plot: \n{{plot}}\n\nPublic-template output expression (unrendered placeholders):\n{{question}}\n{% endif %}"
+  },
+  "expert_066": {
+    "expert_id": "expert_066",
+    "description": "Operation: Answer a question using a movie plot, with an explicit unanswerable response.\nInputs: Movie title, plot and question.\nOutput: Answer text; for an unanswerable question, 'Not answerable'.\n\nPublic task dataset/subset: duorc/ParaphraseRC\n\nPublic template name: movie_director\n\nPublic-template input instruction (unrendered placeholders):\nI am a movie director and I just received the following movie plot. Could you help me answer this question? If not, let me know by writing \"{{\"Not answerable\"}}\".\n\nPlot title: {{title}}\nMovie plot: {{plot}}\nMy question: {{question}}\n\nPublic-template output expression (unrendered placeholders):\n{% if no_answer %}\nNot answerable\n{% else %}\n{{answers|choice}}\n{% endif %}"
+  },
+  "expert_067": {
+    "expert_id": "expert_067",
+    "description": "Operation: Answer a question using a movie plot, with an explicit unanswerable response.\nInputs: Movie title, plot and question.\nOutput: Answer text; for an unanswerable question, 'Insufficient information to provide an answer.'.\n\nPublic task dataset/subset: duorc/ParaphraseRC\n\nPublic template name: question_answering\n\nPublic-template input instruction (unrendered placeholders):\nQuestion: {{question}}\nIf there is no answer, please output \"{{\"Insufficient information to provide an answer.\"}}\".\nMovie title: {{title}}\nContext: {{plot}}\n\nPublic-template output expression (unrendered placeholders):\n{% if no_answer %}\nInsufficient information to provide an answer.\n{% else %}\n{{answers|choice}}\n{% endif %}"
+  },
+  "expert_068": {
+    "expert_id": "expert_068",
+    "description": "Operation: Generate a title for a movie plot.\nInputs: Movie plot.\nOutput: Movie title.\n\nPublic task dataset/subset: duorc/ParaphraseRC\n\nPublic template name: title_generation\n\nPublic-template input instruction (unrendered placeholders):\nSuggest a movie title for the following movie plot: {{plot}}\n\nPublic-template output expression (unrendered placeholders):\n{{title}}"
+  },
+  "expert_069": {
+    "expert_id": "expert_069",
+    "description": "Operation: Answer a question using a movie plot, with an explicit unanswerable response.\nInputs: Movie title, plot and question.\nOutput: Answer text; for an unanswerable question, 'No answer'.\n\nPublic task dataset/subset: duorc/SelfRC\n\nPublic template name: answer_question\n\nPublic-template input instruction (unrendered placeholders):\nPlease answer the following question about this movie plot. If it's un-answerable, please output \"{{\"No answer\"}}\".\n\nQuestion: {{question}}\nMovie plot title: {{title}}\nMovie plot: {{plot}}\n\nPublic-template output expression (unrendered placeholders):\n{% if no_answer %}\nNo answer\n{% else %}\n{{answers | choice }}\n{% endif %}"
+  },
+  "expert_070": {
+    "expert_id": "expert_070",
+    "description": "Operation: Generate a movie plot around a supplied question-answer pair.\nInputs: Question and its supplied answer.\nOutput: Movie plot text.\n\nPublic task dataset/subset: duorc/SelfRC\n\nPublic template name: build_story_around_qa\n\nPublic-template input instruction (unrendered placeholders):\n{% if no_answer == false%}\nBuild a movie plot around this: {{ question }} {{answers|choice}}\n\nPublic-template output expression (unrendered placeholders):\n{{ plot }}\n{% endif %}"
+  },
+  "expert_071": {
+    "expert_id": "expert_071",
+    "description": "Operation: Answer a question using a movie plot, with an explicit unanswerable response.\nInputs: Movie title, plot and question.\nOutput: Answer text; for an unanswerable question, \"No I can't\".\n\nPublic task dataset/subset: duorc/SelfRC\n\nPublic template name: decide_worth_it\n\nPublic-template input instruction (unrendered placeholders):\nI am trying to decide whether it's worth it to invest in this film proposal. Can you help me answer a few questions? If you can't, please say \"{{\"No I can't\"}}\".\n\nQuestion: {{question}}\nMovie title: {{title}}\nMovie plot: {{plot}}\n\nPublic-template output expression (unrendered placeholders):\n{% if no_answer %}\nNo I can't\n{% else %}\n{{answers|choice}}\n{% endif %}"
+  },
+  "expert_072": {
+    "expert_id": "expert_072",
+    "description": "Operation: Answer a question using a movie plot, with an explicit unanswerable response.\nInputs: Movie title, plot and question.\nOutput: Answer text; for an unanswerable question, \"Can't answer\".\n\nPublic task dataset/subset: duorc/SelfRC\n\nPublic template name: extract_answer\n\nPublic-template input instruction (unrendered placeholders):\nExtract the answer to the following question from the movie plot. If the question isn't answerable, please output \"{{\"Can't answer\"}}\".\nQuestion: {{question}}\nTitle: {{title}}\nMovie plot: {{plot}}\n\nPublic-template output expression (unrendered placeholders):\n{% if no_answer %}\nCan't answer\n{% else %}\n{{answers | choice }}\n{% endif %}"
+  },
+  "expert_073": {
+    "expert_id": "expert_073",
+    "description": "Operation: Generate a question about a movie plot.\nInputs: Movie plot.\nOutput: A question about the plot.\n\nPublic task dataset/subset: duorc/SelfRC\n\nPublic template name: generate_question\n\nPublic-template input instruction (unrendered placeholders):\nGenerate a question about the following movie plot: {{ plot }}\n\nPublic-template output expression (unrendered placeholders):\n{{ question }}"
+  },
+  "expert_074": {
+    "expert_id": "expert_074",
+    "description": "Operation: Generate a movie-plot question with a supplied answer.\nInputs: Movie plot and desired answer.\nOutput: A question whose answer is the supplied text.\n\nPublic task dataset/subset: duorc/SelfRC\n\nPublic template name: generate_question_by_answer\n\nPublic-template input instruction (unrendered placeholders):\n{% if no_answer == false%}\nGenerate a question that has the following answer: \n{{answers|choice}} \nfor the following movie plot: \n{{plot}}\n\nPublic-template output expression (unrendered placeholders):\n{{question}}\n{% endif %}"
+  },
+  "expert_075": {
+    "expert_id": "expert_075",
+    "description": "Operation: Answer a question using a movie plot, with an explicit unanswerable response.\nInputs: Movie title, plot and question.\nOutput: Answer text; for an unanswerable question, 'Not answerable'.\n\nPublic task dataset/subset: duorc/SelfRC\n\nPublic template name: movie_director\n\nPublic-template input instruction (unrendered placeholders):\nI am a movie director and I just received the following movie plot. Could you help me answer this question? If not, let me know by writing \"{{\"Not answerable\"}}\".\n\nPlot title: {{title}}\nMovie plot: {{plot}}\nMy question: {{question}}\n\nPublic-template output expression (unrendered placeholders):\n{% if no_answer %}\nNot answerable\n{% else %}\n{{answers|choice}}\n{% endif %}"
+  },
+  "expert_076": {
+    "expert_id": "expert_076",
+    "description": "Operation: Answer a question using a movie plot, with an explicit unanswerable response.\nInputs: Movie title, plot and question.\nOutput: Answer text; for an unanswerable question, 'Insufficient information to provide an answer.'.\n\nPublic task dataset/subset: duorc/SelfRC\n\nPublic template name: question_answering\n\nPublic-template input instruction (unrendered placeholders):\nQuestion: {{question}}\nIf there is no answer, please output \"{{\"Insufficient information to provide an answer.\"}}\".\nMovie title: {{title}}\nContext: {{plot}}\n\nPublic-template output expression (unrendered placeholders):\n{% if no_answer %}\nInsufficient information to provide an answer.\n{% else %}\n{{answers|choice}}\n{% endif %}"
+  },
+  "expert_077": {
+    "expert_id": "expert_077",
+    "description": "Operation: Generate a title for a movie plot.\nInputs: Movie plot.\nOutput: Movie title.\n\nPublic task dataset/subset: duorc/SelfRC\n\nPublic template name: title_generation\n\nPublic-template input instruction (unrendered placeholders):\nSuggest a movie title for the following movie plot: {{plot}}\n\nPublic-template output expression (unrendered placeholders):\n{{title}}"
+  },
+  "expert_096": {
+    "expert_id": "expert_096",
+    "description": "Operation: Answer a complex factual question by combining facts.\nInputs: Question text.\nOutput: Factual answer text.\n\nPublic task dataset/subset: kilt_tasks/hotpotqa\n\nPublic template name: combining_facts\n\nPublic-template input instruction (unrendered placeholders):\n{% if output %}\nCombine facts and answer this: {{input}}\n\nPublic-template output expression (unrendered placeholders):\n{{output | map(attribute=\"answer\") | list | choice}}\n{% endif %}"
+  },
+  "expert_097": {
+    "expert_id": "expert_097",
+    "description": "Operation: Answer a complex factual question by combining facts.\nInputs: Question text.\nOutput: Factual answer text.\n\nPublic task dataset/subset: kilt_tasks/hotpotqa\n\nPublic template name: complex_question\n\nPublic-template input instruction (unrendered placeholders):\n{% if output %}\nHere's a complex question that requires someone to reason about the input, can you answer it?\n{{input}}\n\nPublic-template output expression (unrendered placeholders):\n{{output | map(attribute=\"answer\") | list | choice}}\n{% endif %}"
+  },
+  "expert_098": {
+    "expert_id": "expert_098",
+    "description": "Operation: Answer a complex factual question by combining facts.\nInputs: Question text.\nOutput: Factual answer text.\n\nPublic task dataset/subset: kilt_tasks/hotpotqa\n\nPublic template name: final_exam\n\nPublic-template input instruction (unrendered placeholders):\n{% if output %}\nFINAL EXAM\n\nQuestion 1. {{input}}\n\nPublic-template output expression (unrendered placeholders):\n{{output | map(attribute=\"answer\") | list | choice}}\n{% endif %}"
+  },
+  "expert_099": {
+    "expert_id": "expert_099",
+    "description": "Operation: Answer a complex factual question by combining facts.\nInputs: Question text.\nOutput: Factual answer text.\n\nPublic task dataset/subset: kilt_tasks/hotpotqa\n\nPublic template name: formulate\n\nPublic-template input instruction (unrendered placeholders):\n{% if output %}\nFormulate an answer to this elaborate question: {{input}}\n\nPublic-template output expression (unrendered placeholders):\n{{output | map(attribute=\"answer\") | list | choice}}\n{% endif %}"
+  },
+  "expert_100": {
+    "expert_id": "expert_100",
+    "description": "Operation: Answer a complex factual question by combining facts.\nInputs: Question text.\nOutput: Factual answer text.\n\nPublic task dataset/subset: kilt_tasks/hotpotqa\n\nPublic template name: straighforward_qa\n\nPublic-template input instruction (unrendered placeholders):\n{% if output %}\n{{input}}\n\nPublic-template output expression (unrendered placeholders):\n{{output | map(attribute=\"answer\") | list | choice}}\n{% endif %}"
+  },
+  "expert_110": {
+    "expert_id": "expert_110",
+    "description": "Operation: Judge a proposed answer to a science question using a supplied fact.\nInputs: Combined fact, question and proposed answer.\nOutput: Yes or No.\n\nPublic task dataset/subset: qasc\n\nPublic template name: is_correct_1\n\nPublic-template input instruction (unrendered placeholders):\nIf I tell you that {{combinedfact[0]|capitalize}}{{ combinedfact[1:]|trim('.') }}, and ask you the question \"{{ question[0]|lower }}{{ question[1:] }}\", is the correct answer \"{{ choices.text[0][0]|lower}}{{ choices.text[0][1:]|trim('.') }}\"?\n\nPublic-template output expression (unrendered placeholders):\n{% if answerKey == choices.label[0] %} Yes {% else %} No {% endif %}\n\nPublic-template answer choices: Yes ||| No"
+  },
+  "expert_111": {
+    "expert_id": "expert_111",
+    "description": "Operation: Judge a proposed answer to a science question using a supplied fact.\nInputs: Combined fact, question and proposed answer.\nOutput: Yes or No.\nTemplate-specific conditions: The cited template presents choice index 1 but compares the reference label with choice index 0; this source inconsistency affects its Yes/No supervision.\n\nPublic task dataset/subset: qasc\n\nPublic template name: is_correct_2\n\nPublic-template input instruction (unrendered placeholders):\nDo you think the right answer to the question \"{{ question[0]|lower }}{{ question[1:] }}\" is \"{{ choices.text[1][0]|lower}}{{ choices.text[1][1:]|trim('.') }}\", given that\n {{combinedfact[0]|lower}}{{ combinedfact[1:]|trim('.') }}?\n\nPublic-template output expression (unrendered placeholders):\n{% if answerKey == choices.label[0] %} Yes {% else %} No {% endif %}\n\nPublic-template answer choices: Yes ||| No"
+  },
+  "expert_112": {
+    "expert_id": "expert_112",
+    "description": "Operation: Answer a science question by combining supplied facts.\nInputs: A combined fact, question and answer choices.\nOutput: Selected answer text.\n\nPublic task dataset/subset: qasc\n\nPublic template name: qa_with_combined_facts_1\n\nPublic-template input instruction (unrendered placeholders):\nIf {{ combinedfact[0]|lower }}{{ combinedfact[1:]|trim|trim('.') }}, then {{ question[0]|lower }}{{question[1:]|trim|trim('?') }}?\n\nAnswer choices:\n- {{answer_choices | join(\"\\n - \") }}\n\nPublic-template output expression (unrendered placeholders):\n{% for choice in choices.label %} {% if choice == answerKey %}{{ answer_choices[loop.index - 1] }}{% endif %}{% endfor %}\n\nPublic-template answer choices: {{choices.text | join(\"|||\")}}"
+  },
+  "expert_113": {
+    "expert_id": "expert_113",
+    "description": "Operation: Answer a science question by combining supplied facts.\nInputs: Two supporting facts, question and answer choices.\nOutput: Selected answer text.\n\nPublic task dataset/subset: qasc\n\nPublic template name: qa_with_separated_facts_1\n\nPublic-template input instruction (unrendered placeholders):\n{{ fact1[0]|capitalize }}{{ fact1[1:]|trim|trim('.') }}, and {{fact2[0]|lower }}{{ fact2[1:]|trim|trim('.') }}. Given these facts, {{ question[0]|lower }}{{question[1:]|trim('?') }} among the following options:\n- {{answer_choices | join(\"\\n - \") }}\n\nPublic-template output expression (unrendered placeholders):\n{% for choice in choices.label %} {% if choice == answerKey %}{{ answer_choices[loop.index - 1] }}{% endif %}{% endfor %}\n\nPublic-template answer choices: {{choices.text | join(\"|||\")}}"
+  },
+  "expert_114": {
+    "expert_id": "expert_114",
+    "description": "Operation: Answer a science question by combining supplied facts.\nInputs: Two supporting facts, question and answer choices.\nOutput: Selected answer text.\n\nPublic task dataset/subset: qasc\n\nPublic template name: qa_with_separated_facts_2\n\nPublic-template input instruction (unrendered placeholders):\nFact 1: {{ fact1[0]|capitalize }}{{ fact1[1:]|trim|trim('.') }}.\n\nFact 2: {{fact2[0]|capitalize }}{{ fact2[1:]|trim|trim('.') }}.\n\nGiven the two facts above, answer the question \"{{ question }}\" with the following options: \n- {{answer_choices | join(\"\\n - \") }}\n\nPublic-template output expression (unrendered placeholders):\n{% for choice in choices.label %} {% if choice == answerKey %}{{ answer_choices[loop.index - 1] }}{% endif %}{% endfor %}\n\nPublic-template answer choices: {{choices.text | join(\"|||\")}}"
+  },
+  "expert_115": {
+    "expert_id": "expert_115",
+    "description": "Operation: Answer a science question by combining supplied facts.\nInputs: Two supporting facts, question.\nOutput: Answer text.\n\nPublic task dataset/subset: qasc\n\nPublic template name: qa_with_separated_facts_3\n\nPublic-template input instruction (unrendered placeholders):\nFact 1: {{ fact1[0]|capitalize }}{{ fact1[1:]|trim|trim('.') }}.\n\nFact 2: {{fact2[0]|capitalize }}{{ fact2[1:]|trim|trim('.') }}.\n\nGiven the two facts above, {{ question[0]|lower }}{{question[1:]|trim('?') }}?\n\nPublic-template output expression (unrendered placeholders):\n{% for choice in choices.label %} {% if choice == answerKey %}{{ answer_choices[loop.index - 1] }}{% endif %}{% endfor %}\n\nPublic-template answer choices: {{choices.text | join(\"|||\")}}"
+  },
+  "expert_116": {
+    "expert_id": "expert_116",
+    "description": "Operation: Answer a science question by combining supplied facts.\nInputs: Two supporting facts, question and answer choices.\nOutput: Selected answer text.\n\nPublic task dataset/subset: qasc\n\nPublic template name: qa_with_separated_facts_4\n\nPublic-template input instruction (unrendered placeholders):\nYou are presented with the question \"{{ question }}\" and the following answer choices: \n- {{answer_choices | join(\"\\n - \") }}\n\nNow knowing that {{ fact1[0]|lower }}{{ fact1[1:]|trim|trim('.') }} and {{fact2[0]|lower }}{{ fact2[1:]|trim|trim('.') }}, choose the best answer.\n\nPublic-template output expression (unrendered placeholders):\n{% for choice in choices.label %} {% if choice == answerKey %}{{ answer_choices[loop.index - 1] }}{% endif %}{% endfor %}\n\nPublic-template answer choices: {{choices.text | join(\"|||\")}}"
+  },
+  "expert_117": {
+    "expert_id": "expert_117",
+    "description": "Operation: Answer a science question by combining supplied facts.\nInputs: Two supporting facts, question.\nOutput: Answer text.\n\nPublic task dataset/subset: qasc\n\nPublic template name: qa_with_separated_facts_5\n\nPublic-template input instruction (unrendered placeholders):\nYou are presented with the quiz \"{{ question }}\" \n\nBut you don't know the answer, so you turn to your teacher to ask for hints. He says that \"{{ fact1[0]|lower }}{{ fact1[1:]|trim|trim('.') }}\" and \"{{fact2[0]|lower }}{{ fact2[1:]|trim|trim('.') }}\". \n\nSo, what's the best answer to the question?\n\nPublic-template output expression (unrendered placeholders):\n{% for choice in choices.label %} {% if choice == answerKey %}{{ answer_choices[loop.index - 1] }}{% endif %}{% endfor %}\n\nPublic-template answer choices: {{choices.text | join(\"|||\")}}"
+  },
+  "expert_119": {
+    "expert_id": "expert_119",
+    "description": "Operation: Answer a reading-comprehension question by choosing among options.\nInputs: Context passage and question; four labeled choices.\nOutput: An option letter A, B, C or D.\n\nPublic task dataset/subset: quail\n\nPublic template name: context_description_question_answer_id\n\nPublic-template input instruction (unrendered placeholders):\n{{ context }}\nAccording to the above context, choose the correct option to answer the following question.\nQuestion: {{ question }}\nOptions:\n{% for k in range(answers | length) %}\n{{'. '.join([answer_choices[k], answers[k]])}}\n{% endfor %}\n\nPublic-template output expression (unrendered placeholders):\n{{ answer_choices[correct_answer_id] }}\n\nPublic-template answer choices: A ||| B ||| C ||| D"
+  },
+  "expert_120": {
+    "expert_id": "expert_120",
+    "description": "Operation: Answer a reading-comprehension question by choosing among options.\nInputs: Context passage and question; answer-choice texts.\nOutput: Answer text.\n\nPublic task dataset/subset: quail\n\nPublic template name: context_description_question_answer_text\n\nPublic-template input instruction (unrendered placeholders):\n{{ context }}\nAccording to the above context, choose the correct option to answer the following question.\nQuestion: {{ question }}\nOptions:\n- {{ answer_choices | join(\"\\n- \") }}\n\nPublic-template output expression (unrendered placeholders):\n{{ answer_choices[correct_answer_id] }}\n\nPublic-template answer choices: {{answers | join(\"|||\")}}"
+  },
+  "expert_121": {
+    "expert_id": "expert_121",
+    "description": "Operation: Answer a reading-comprehension question.\nInputs: Context passage and question.\nOutput: Answer text.\n\nPublic task dataset/subset: quail\n\nPublic template name: context_description_question_text\n\nPublic-template input instruction (unrendered placeholders):\n{{ context }}\nAccording to the above context, answer the following question.\n{{ question }}\n\nPublic-template output expression (unrendered placeholders):\n{{ answer_choices[correct_answer_id] }}\n\nPublic-template answer choices: {{answers | join(\"|||\")}}"
+  },
+  "expert_122": {
+    "expert_id": "expert_122",
+    "description": "Operation: Answer a reading-comprehension question by choosing among options.\nInputs: Context passage and question; four labeled choices.\nOutput: An option letter A, B, C or D.\n\nPublic task dataset/subset: quail\n\nPublic template name: context_question_answer_description_id\n\nPublic-template input instruction (unrendered placeholders):\n{{ context }}\nQuestion: {{ question }}\nOptions:\n{% for k in range(answers | length) %}\n{{'. '.join([answer_choices[k], answers[k]])}}\n{% endfor %}\n===\nThe correct answer is\n\nPublic-template output expression (unrendered placeholders):\n{{ answer_choices[correct_answer_id] }}\n\nPublic-template answer choices: A ||| B ||| C ||| D"
+  },
+  "expert_123": {
+    "expert_id": "expert_123",
+    "description": "Operation: Answer a reading-comprehension question by choosing among options.\nInputs: Context passage and question; answer-choice texts.\nOutput: Answer text.\n\nPublic task dataset/subset: quail\n\nPublic template name: context_question_answer_description_text\n\nPublic-template input instruction (unrendered placeholders):\n{{ context }}\nQuestion: {{ question }}\nOptions:\n- {{ answer_choices | join(\" \\n - \") }}\n===\nThe correct answer is\n\nPublic-template output expression (unrendered placeholders):\n{{ answer_choices[correct_answer_id] }}\n\nPublic-template answer choices: {{answers | join(\"|||\")}}"
+  },
+  "expert_124": {
+    "expert_id": "expert_124",
+    "description": "Operation: Answer a reading-comprehension question by choosing among options.\nInputs: Context passage and question; four labeled choices.\nOutput: An option letter A, B, C or D.\n\nPublic task dataset/subset: quail\n\nPublic template name: context_question_description_answer_id\n\nPublic-template input instruction (unrendered placeholders):\n{{ context }}\n{{ question }}\nPick the correct answer from the following options:\n{% for k in range(answers | length) %}\n{{'. '.join([answer_choices[k], answers[k]])}}\n{% endfor %}\n\nPublic-template output expression (unrendered placeholders):\n{{ answer_choices[correct_answer_id] }}\n\nPublic-template answer choices: A ||| B ||| C ||| D"
+  },
+  "expert_125": {
+    "expert_id": "expert_125",
+    "description": "Operation: Answer a reading-comprehension question by choosing among options.\nInputs: Context passage and question; answer-choice texts.\nOutput: Answer text.\n\nPublic task dataset/subset: quail\n\nPublic template name: context_question_description_answer_text\n\nPublic-template input instruction (unrendered placeholders):\n{{ context }}\n{{ question }}\nPick the correct answer from the following options:\n- {{ answer_choices | join(\"\\n- \") }}\n\nPublic-template output expression (unrendered placeholders):\n{{ answer_choices[correct_answer_id] }}\n\nPublic-template answer choices: {{answers | join(\"|||\")}}"
+  },
+  "expert_126": {
+    "expert_id": "expert_126",
+    "description": "Operation: Answer a reading-comprehension question.\nInputs: Context passage and question.\nOutput: Answer text.\n\nPublic task dataset/subset: quail\n\nPublic template name: context_question_description_text\n\nPublic-template input instruction (unrendered placeholders):\n{{ context }}\nQuestion: {{ question }}\n===\nThe answer to the above question is\n\nPublic-template output expression (unrendered placeholders):\n{{ answer_choices[correct_answer_id] }}\n\nPublic-template answer choices: {{answers | join(\"|||\")}}"
+  },
+  "expert_127": {
+    "expert_id": "expert_127",
+    "description": "Operation: Answer a reading-comprehension question by choosing among options.\nInputs: Context passage and question; four labeled choices.\nOutput: An option letter A, B, C or D.\n\nPublic task dataset/subset: quail\n\nPublic template name: description_context_question_answer_id\n\nPublic-template input instruction (unrendered placeholders):\nRead the following context and choose the correct option to answer the question.\nContext: {{ context }}\nQuestion: {{ question }}\nOptions:\n{% for k in range(answers | length) %}\n{{'. '.join([answer_choices[k], answers[k]])}}\n{% endfor %}\n\nPublic-template output expression (unrendered placeholders):\n{{ answer_choices[correct_answer_id] }}\n\nPublic-template answer choices: A ||| B ||| C ||| D"
+  },
+  "expert_128": {
+    "expert_id": "expert_128",
+    "description": "Operation: Answer a reading-comprehension question by choosing among options.\nInputs: Context passage and question; answer-choice texts.\nOutput: Answer text.\n\nPublic task dataset/subset: quail\n\nPublic template name: description_context_question_answer_text\n\nPublic-template input instruction (unrendered placeholders):\nRead the following context and choose the correct option to answer the question.\nContext: {{ context }}\nQuestion: {{ question }}\nOptions:\n- {{ answer_choices | join(\"\\n- \") }}\n\nPublic-template output expression (unrendered placeholders):\n{{ answer_choices[correct_answer_id] }}\n\nPublic-template answer choices: {{answers | join(\"|||\")}}"
+  },
+  "expert_129": {
+    "expert_id": "expert_129",
+    "description": "Operation: Answer a reading-comprehension question.\nInputs: Context passage and question.\nOutput: Answer text.\n\nPublic task dataset/subset: quail\n\nPublic template name: description_context_question_text\n\nPublic-template input instruction (unrendered placeholders):\nRead the following context and answer the question.\nContext: {{ context }}\nQuestion: {{ question }}\nAnswer:\n\nPublic-template output expression (unrendered placeholders):\n{{ answer_choices[correct_answer_id] }}\n\nPublic-template answer choices: {{answers | join(\"|||\")}}"
+  },
+  "expert_130": {
+    "expert_id": "expert_130",
+    "description": "Operation: Answer a reading-comprehension question by choosing among options.\nInputs: Context passage and question; four labeled choices.\nOutput: An option letter A, B, C or D.\n\nPublic task dataset/subset: quail\n\nPublic template name: no_prompt_id\n\nPublic-template input instruction (unrendered placeholders):\n{{ context }}\n{{ question }}\n{% for k in range(answers | length) %}\n{{'. '.join([answer_choices[k], answers[k]])}}\n{% endfor %}\n\nPublic-template output expression (unrendered placeholders):\n{{ answer_choices[correct_answer_id] }}\n\nPublic-template answer choices: A ||| B ||| C ||| D"
+  },
+  "expert_131": {
+    "expert_id": "expert_131",
+    "description": "Operation: Answer a reading-comprehension question by choosing among options.\nInputs: Context passage and question; answer-choice texts.\nOutput: Answer text.\n\nPublic task dataset/subset: quail\n\nPublic template name: no_prompt_text\n\nPublic-template input instruction (unrendered placeholders):\n{{ context }}\n{{ question }}\n- {{ answer_choices | join(\"\\n- \") }}\n\nPublic-template output expression (unrendered placeholders):\n{{ answer_choices[correct_answer_id] }}\n\nPublic-template answer choices: {{answers | join(\"|||\")}}"
+  },
+  "expert_132": {
+    "expert_id": "expert_132",
+    "description": "Operation: Solve a qualitative reasoning question comparing two situations.\nInputs: A story or question and two candidate entity descriptions.\nOutput: The chosen entity text.\n\nPublic task dataset/subset: quarel\n\nPublic template name: choose_between\n\nPublic-template input instruction (unrendered placeholders):\nChoose between \"{{answer_choices[0]}}\" and  \"{{answer_choices[1]}}\".\nQuestion: {{question}}\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[answer_index]}}\n\nPublic-template answer choices: {{world_literals.world1[0]}} ||| {{world_literals.world2[0]}}"
+  },
+  "expert_133": {
+    "expert_id": "expert_133",
+    "description": "Operation: Solve a qualitative reasoning question comparing two situations.\nInputs: A story or question and two candidate entity descriptions.\nOutput: The chosen entity text.\nTemplate-specific conditions: Use entity text rather than A/B option IDs.\n\nPublic task dataset/subset: quarel\n\nPublic template name: do_not_use\n\nPublic-template input instruction (unrendered placeholders):\nQuestion: {{question}}\n\nDo not use {{\"A\"}} and {{\"B\"}} to answer the question but instead, choose between \"{{answer_choices[0]}}\" and  \"{{answer_choices[1]}}\".\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[answer_index]}}\n\nPublic-template answer choices: {{world_literals.world1[0]}} ||| {{world_literals.world2[0]}}"
+  },
+  "expert_134": {
+    "expert_id": "expert_134",
+    "description": "Operation: Solve a qualitative reasoning question comparing two situations.\nInputs: A story or question and two candidate entity descriptions.\nOutput: The chosen entity text.\n\nPublic task dataset/subset: quarel\n\nPublic template name: heres_a_story\n\nPublic-template input instruction (unrendered placeholders):\nHere's a short story: {{question}}.\n\nWhat is the most sensical answer between \"{{answer_choices[0]}}\" and  \"{{answer_choices[1]}}\"?\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[answer_index]}}\n\nPublic-template answer choices: {{world_literals.world1[0]}} ||| {{world_literals.world2[0]}}"
+  },
+  "expert_135": {
+    "expert_id": "expert_135",
+    "description": "Operation: Solve a qualitative reasoning question comparing two situations.\nInputs: A story or question and two candidate entity descriptions.\nOutput: The chosen entity text.\n\nPublic task dataset/subset: quarel\n\nPublic template name: logic_test\n\nPublic-template input instruction (unrendered placeholders):\nHere's a logic test: {{question}}\n\nChoose the answer between \"{{answer_choices[0]}}\" and \"{{answer_choices[1]}}\".\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[answer_index]}}\n\nPublic-template answer choices: {{world_literals.world1[0]}} ||| {{world_literals.world2[0]}}"
+  },
+  "expert_136": {
+    "expert_id": "expert_136",
+    "description": "Operation: Solve a qualitative reasoning question comparing two situations.\nInputs: A story or question and two candidate entity descriptions.\nOutput: The chosen entity text.\n\nPublic task dataset/subset: quarel\n\nPublic template name: testing_students\n\nPublic-template input instruction (unrendered placeholders):\nI am testing my students' logic.\nWhat is the answer they should choose between \"{{answer_choices[0]}}\" and \"{{answer_choices[1]}}\"?\nLogic test: {{question}}\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[answer_index]}}\n\nPublic-template answer choices: {{world_literals.world1[0]}} ||| {{world_literals.world2[0]}}"
+  },
+  "expert_137": {
+    "expert_id": "expert_137",
+    "description": "Operation: Apply a qualitative fact or paragraph to answer a comparison question.\nInputs: Supporting paragraph, question (possibly containing a blank), and alternative answer texts.\nOutput: The selected answer text.\n\nPublic task dataset/subset: quartz\n\nPublic template name: answer_question_based_on\n\nPublic-template input instruction (unrendered placeholders):\nAnswer the question based on the following text.\n\nQuestion:\n\n{% if '_____' in question %}\n{{ question | trim(\".?!\") | replace(\"_____\", answer_choices | join(\" or \")) }}{{ \"?\" }} \n{% else %}\n{{ question | trim(\".?!\") }} {{ answer_choices | join(\" or \") }}{{ \"?\" }} \n{% endif %}\n\nText:\n\n{{ para }}\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[choices.label.index(answerKey)]}}\n\nPublic-template answer choices: {{choices.text | join(\"|||\")}}"
+  },
+  "expert_138": {
+    "expert_id": "expert_138",
+    "description": "Operation: Apply a qualitative fact or paragraph to answer a comparison question.\nInputs: Supporting paragraph, question (possibly containing a blank), and alternative answer texts.\nOutput: The selected answer text.\n\nPublic task dataset/subset: quartz\n\nPublic template name: answer_question_below\n\nPublic-template input instruction (unrendered placeholders):\nAnswer the question below:\n\n{% if '_____' in question %}\n{{ question | trim(\".?!\") | replace(\"_____\", answer_choices | join(\" or \")) }}{{ \"?\" }} \n{% else %}\n{{ question | trim(\".?!\") }} {{  answer_choices | join(\" or \") }}{{ \"?\" }} \n{% endif %}\n\nAssuming that:\n\n{{ para }}\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[choices.label.index(answerKey)]}}\n\nPublic-template answer choices: {{choices.text | join(\"|||\")}}"
+  },
+  "expert_139": {
+    "expert_id": "expert_139",
+    "description": "Operation: Apply a qualitative fact or paragraph to answer a comparison question.\nInputs: Supporting paragraph, question (possibly containing a blank), and alternative answer texts.\nOutput: The selected answer text.\n\nPublic task dataset/subset: quartz\n\nPublic template name: given_the_fact_answer_the_q\n\nPublic-template input instruction (unrendered placeholders):\nGiven the fact that:\n\n{{ para }}\n\nAnswer the question:\n\n{% if '_____' in question %}\n{{ question | trim(\".?!\") | replace(\"_____\", answer_choices | join(\" or \")) }}{{ \"?\" }} \n{% else %}\n{{ question | trim(\".?!\") }} {{ answer_choices | join(\" or \") }}{{ \"?\" }} \n{% endif %}\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[choices.label.index(answerKey)]}}\n\nPublic-template answer choices: {{choices.text | join(\"|||\")}}"
+  },
+  "expert_140": {
+    "expert_id": "expert_140",
+    "description": "Operation: Apply a qualitative fact or paragraph to answer a comparison question.\nInputs: Supporting paragraph, question (possibly containing a blank), and alternative answer texts.\nOutput: The selected answer text.\n\nPublic task dataset/subset: quartz\n\nPublic template name: having_read_above_passage\n\nPublic-template input instruction (unrendered placeholders):\n{{ para }}\n\nHaving read the above passage, choose the right answer to the following question (choices are {{ answer_choices | join(\" or \") }} ):\n\n{% if '_____' in question %}\n{{ question | trim(\".?!\") | replace(\"_____\", answer_choices | join(\" or \")) }}{{ \"?\" }} \n{% else %}\n{{ question | trim(\".?!\") }} {{ answer_choices | join(\" or \") }}{{ \"?\" }} \n{% endif %}\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[choices.label.index(answerKey)]}}\n\nPublic-template answer choices: {{choices.text | join(\"|||\")}}"
+  },
+  "expert_141": {
+    "expert_id": "expert_141",
+    "description": "Operation: Apply a qualitative fact or paragraph to answer a comparison question.\nInputs: Supporting paragraph, question (possibly containing a blank), and alternative answer texts.\nOutput: The selected answer text.\n\nPublic task dataset/subset: quartz\n\nPublic template name: paragraph_question_plain_concat\n\nPublic-template input instruction (unrendered placeholders):\n{{ para }}\n{% if '_____' in question %}\n{{ question | trim(\".?!\") | replace(\"_____\", answer_choices | join(\" or \")) }}{{ \"?\" }} \n{% else %}\n{{ question | trim(\".?!\")}} {{ answer_choices | join(\" or \") }}{{ \"?\" }} \n{% endif %}\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[choices.label.index(answerKey)]}}\n\nPublic-template answer choices: {{choices.text | join(\"|||\")}}"
+  },
+  "expert_142": {
+    "expert_id": "expert_142",
+    "description": "Operation: Apply a qualitative fact or paragraph to answer a comparison question.\nInputs: Supporting paragraph, question (possibly containing a blank), and alternative answer texts.\nOutput: The selected answer text.\n\nPublic task dataset/subset: quartz\n\nPublic template name: read_passage_below_choose\n\nPublic-template input instruction (unrendered placeholders):\nRead the passage below and choose the right answer to the following question (choices are {{ answer_choices | join(\" or \") }} ):\n\n{{ para }}\n\n{% if '_____' in question %}\n{{ question | trim(\".?!\") | replace(\"_____\", answer_choices | join(\" or \")) }}{{ \"?\" }} \n{% else %}\n{{ question | trim(\".?!\") }} {{ answer_choices | join(\" or \") }}{{ \"?\" }} \n{% endif %}\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[choices.label.index(answerKey)]}}\n\nPublic-template answer choices: {{choices.text | join(\"|||\")}}"
+  },
+  "expert_143": {
+    "expert_id": "expert_143",
+    "description": "Operation: Apply a qualitative fact or paragraph to answer a comparison question.\nInputs: Supporting paragraph, question (possibly containing a blank), and alternative answer texts.\nOutput: The selected answer text.\n\nPublic task dataset/subset: quartz\n\nPublic template name: use_info_from_paragraph_question\n\nPublic-template input instruction (unrendered placeholders):\nUse information from the paragraph to answer the question.\n\nParagraph :\n\n{{ para }}\n\nQuestion:\n\n{% if '_____' in question %}\n{{ question | trim(\".?!\") | replace(\"_____\", answer_choices | join(\" or \")) }}{{ \"?\" }} \n{% else %}\n{{ question | trim(\".?!\") }} {{ answer_choices | join(\" or \") }}{{ \"?\" }} \n{% endif %}\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[choices.label.index(answerKey)]}}\n\nPublic-template answer choices: {{choices.text | join(\"|||\")}}"
+  },
+  "expert_144": {
+    "expert_id": "expert_144",
+    "description": "Operation: Apply a qualitative fact or paragraph to answer a comparison question.\nInputs: Supporting paragraph, question (possibly containing a blank), and alternative answer texts.\nOutput: The selected answer text.\n\nPublic task dataset/subset: quartz\n\nPublic template name: use_info_from_question_paragraph\n\nPublic-template input instruction (unrendered placeholders):\nUse information from the paragraph to answer the question.\n\nQuestion:\n\n{% if '_____' in question %}\n{{ question | trim(\".?!\") | replace(\"_____\", answer_choices | join(\" or \")) }}{{ \"?\" }} \n{% else %}\n{{ question | trim(\".?!\") }} {{ answer_choices | join(\" or \") }}{{ \"?\" }} \n{% endif %}\n\nParagraph :\n\n{{ para }}\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[choices.label.index(answerKey)]}}\n\nPublic-template answer choices: {{choices.text | join(\"|||\")}}"
+  },
+  "expert_145": {
+    "expert_id": "expert_145",
+    "description": "Operation: Answer a passage-based question, including references to entities in the passage.\nInputs: Passage and question.\nOutput: Answer text from the passage.\n\nPublic task dataset/subset: quoref\n\nPublic template name: Answer Friend Question\n\nPublic-template input instruction (unrendered placeholders):\nA friend asked me to answer this question: {{question}}, using the article: {{context}}, what would be the answer ?\n\nPublic-template output expression (unrendered placeholders):\n{{answers.text | choice}}"
+  },
+  "expert_146": {
+    "expert_id": "expert_146",
+    "description": "Operation: Answer a passage-based question, including references to entities in the passage.\nInputs: Passage and question.\nOutput: Answer text from the passage.\n\nPublic task dataset/subset: quoref\n\nPublic template name: Answer Question Given Context\n\nPublic-template input instruction (unrendered placeholders):\nGiven the following context:\n\n{{context}}\n\nanswer the following question:\n\n{{question}}\n\nPublic-template output expression (unrendered placeholders):\n{{answers.text | choice}}"
+  },
+  "expert_147": {
+    "expert_id": "expert_147",
+    "description": "Operation: Answer a passage-based question, including references to entities in the passage.\nInputs: Passage and question.\nOutput: Answer text from the passage.\n\nPublic task dataset/subset: quoref\n\nPublic template name: Answer Test\n\nPublic-template input instruction (unrendered placeholders):\nI have a test where I am given the following article, what is an answer for the question: {{question}} ?\n\n{{context}}\n\nPublic-template output expression (unrendered placeholders):\n{{answers.text | choice}}"
+  },
+  "expert_148": {
+    "expert_id": "expert_148",
+    "description": "Operation: Answer a passage-based question, including references to entities in the passage.\nInputs: Passage and question.\nOutput: Answer text from the passage.\n\nPublic task dataset/subset: quoref\n\nPublic template name: Context Contains Answer\n\nPublic-template input instruction (unrendered placeholders):\nThis article: {{context}} contains an answer for the question: {{question}}, what is it ?\n\nPublic-template output expression (unrendered placeholders):\n{{answers.text | choice}}"
+  },
+  "expert_149": {
+    "expert_id": "expert_149",
+    "description": "Operation: Answer a passage-based question, including references to entities in the passage.\nInputs: Passage and question.\nOutput: Answer text from the passage.\n\nPublic task dataset/subset: quoref\n\nPublic template name: Find Answer\n\nPublic-template input instruction (unrendered placeholders):\nThe following article contains an answer for the question: {{question}} , can you please find it? \n\n{{context}}\n\nPublic-template output expression (unrendered placeholders):\n{{answers.text | choice}}"
+  },
+  "expert_150": {
+    "expert_id": "expert_150",
+    "description": "Operation: Answer a passage-based question, including references to entities in the passage.\nInputs: Passage and question.\nOutput: Answer text from the passage.\n\nPublic task dataset/subset: quoref\n\nPublic template name: Found Context Online\n\nPublic-template input instruction (unrendered placeholders):\nFound the following article online, use it to answer the question: {{question}}\n\n{{context}}\n\nPublic-template output expression (unrendered placeholders):\n{{answers.text | choice}}"
+  },
+  "expert_151": {
+    "expert_id": "expert_151",
+    "description": "Operation: Answer a passage-based question, including references to entities in the passage.\nInputs: Passage and question.\nOutput: Answer text from the passage.\n\nPublic task dataset/subset: quoref\n\nPublic template name: Given Context Answer Question\n\nPublic-template input instruction (unrendered placeholders):\n{{question}}\n\nAnswer the above question based on the context below:\n\n{{context}}\n\nPublic-template output expression (unrendered placeholders):\n{{answers.text | choice}}"
+  },
+  "expert_152": {
+    "expert_id": "expert_152",
+    "description": "Operation: Answer a passage-based question, including references to entities in the passage.\nInputs: Passage and question.\nOutput: Answer text from the passage.\n\nPublic task dataset/subset: quoref\n\nPublic template name: Guess Answer\n\nPublic-template input instruction (unrendered placeholders):\nThe answer to the question: {{question}} is inside the article: {{context}}, can you guess it ?\n\nPublic-template output expression (unrendered placeholders):\n{{answers.text | choice}}"
+  },
+  "expert_153": {
+    "expert_id": "expert_153",
+    "description": "Operation: Generate a title for a passage.\nInputs: Passage text.\nOutput: A title.\n\nPublic task dataset/subset: quoref\n\nPublic template name: Guess Title For Context\n\nPublic-template input instruction (unrendered placeholders):\nGiven the below context:\n\n{{context}}\n\nGuess a valid title for it!\n\nPublic-template output expression (unrendered placeholders):\n{{title}}"
+  },
+  "expert_154": {
+    "expert_id": "expert_154",
+    "description": "Operation: Answer a passage-based question, including references to entities in the passage.\nInputs: Passage and question.\nOutput: Answer text from the passage.\n\nPublic task dataset/subset: quoref\n\nPublic template name: Read And Extract \n\nPublic-template input instruction (unrendered placeholders):\nRead the following paragraph and extract the answer for the question: {{question}}\n\n{{context}}\n\nPublic-template output expression (unrendered placeholders):\n{{answers.text | choice}}"
+  },
+  "expert_155": {
+    "expert_id": "expert_155",
+    "description": "Operation: Answer a passage-based question, including references to entities in the passage.\nInputs: Passage and question.\nOutput: Answer text from the passage.\n\nPublic task dataset/subset: quoref\n\nPublic template name: What Is The Answer\n\nPublic-template input instruction (unrendered placeholders):\nWhat is the answer for the question: {{question}} from the following article ?\n\n{{context}}\n\nPublic-template output expression (unrendered placeholders):\n{{answers.text | choice}}"
+  },
+  "expert_156": {
+    "expert_id": "expert_156",
+    "description": "Operation: Verify a proposed answer to a question about an article.\nInputs: Article, question and a proposed answer.\nOutput: Yes or No.\n\nPublic task dataset/subset: race/high\n\nPublic template name: Is this the right answer\n\nPublic-template input instruction (unrendered placeholders):\n{% set candidate = [\"A\", \"B\", \"C\", \"D\"] | choice %}\nArticle: {{article}}\nQuestion: {{question}}\nYes or no, is the answer \"{{ [options.0,options.1,options.2,options.3][{\"A\":0,\"B\":1,\"C\":2,\"D\":3}[candidate]] }}\"?\n\nPublic-template output expression (unrendered placeholders):\n{% if candidate == answer %}\nYes\n{% else %}\nNo\n{% endif %}\n\nPublic-template answer choices: Yes ||| No"
+  },
+  "expert_157": {
+    "expert_id": "expert_157",
+    "description": "Operation: Answer a question using an article.\nInputs: Article and question.\nOutput: Answer text.\n\nPublic task dataset/subset: race/high\n\nPublic template name: Read the article and answer the question (no option)\n\nPublic-template input instruction (unrendered placeholders):\nRead the following article and answer the question.\nArticle: {{article}}\nQuestion: {{question}}\nAnswer:\n\nPublic-template output expression (unrendered placeholders):\n{{ answer_choices[{\"A\":0,\"B\":1,\"C\":2,\"D\":3}[answer]] }}\n\nPublic-template answer choices: {{ options | join(\"|||\") }}"
+  },
+  "expert_158": {
+    "expert_id": "expert_158",
+    "description": "Operation: Select the answer to a multiple-choice article-comprehension question.\nInputs: Article, question and four answer choices.\nOutput: An option letter A, B, C or D.\n\nPublic task dataset/subset: race/high\n\nPublic template name: Select the best answer\n\nPublic-template input instruction (unrendered placeholders):\nRead the article and select the best answer.\nArticle: {{article}}\nQuestion: {{question}}\nOptions: {{\"A\"}}: {{options.0}}\n{{\"B\"}}: {{options.1}}\n{{\"C\"}}: {{options.2}}\n{{\"D\"}}: {{options.3}}\n\nPublic-template output expression (unrendered placeholders):\n{{answer}}\n\nPublic-template answer choices: A ||| B ||| C ||| D"
+  },
+  "expert_159": {
+    "expert_id": "expert_159",
+    "description": "Operation: Select the answer to a multiple-choice article-comprehension question.\nInputs: Article, question and four answer choices.\nOutput: The selected option text.\n\nPublic task dataset/subset: race/high\n\nPublic template name: Select the best answer (generate span)\n\nPublic-template input instruction (unrendered placeholders):\nRead the following article and select the best answer.\nArticle: {{article}}\nQuestion: {{question}}\n- {{answer_choices | join(\"\\n- \")}}\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[{\"A\":0,\"B\":1,\"C\":2,\"D\":3}[answer]]}}\n\nPublic-template answer choices: {{ options | join(\"|||\") }}"
+  },
+  "expert_160": {
+    "expert_id": "expert_160",
+    "description": "Operation: Select the answer to a multiple-choice article-comprehension question.\nInputs: Article, question and four answer choices.\nOutput: An option letter A, B, C or D.\n\nPublic task dataset/subset: race/high\n\nPublic template name: Select the best answer (no instructions)\n\nPublic-template input instruction (unrendered placeholders):\n{{article}}\n{{question}}\n{{\"A)\"}} {{options.0}}\n{{\"B)\"}} {{options.1}}\n{{\"C)\"}} {{options.2}}\n{{\"D)\"}} {{options.3}}\n\nPublic-template output expression (unrendered placeholders):\n{{answer}}\n\nPublic-template answer choices: A ||| B ||| C ||| D"
+  },
+  "expert_161": {
+    "expert_id": "expert_161",
+    "description": "Operation: Select the answer to a multiple-choice article-comprehension question.\nInputs: Article, question and four answer choices.\nOutput: An option letter A, B, C or D.\n\nPublic task dataset/subset: race/high\n\nPublic template name: Taking a test\n\nPublic-template input instruction (unrendered placeholders):\nI'm taking a test and have to guess the right answer to the question after the article.\nArticle: {{article}}\nQuestion: {{question}}\nOptions: {{\"A\"}}: {{options.0}}\n{{\"B\"}}: {{options.1}}\n{{\"C\"}}: {{options.2}}\n{{\"D\"}}: {{options.3}}\n\nPublic-template output expression (unrendered placeholders):\n{{answer}}\n\nPublic-template answer choices: A ||| B ||| C ||| D"
+  },
+  "expert_162": {
+    "expert_id": "expert_162",
+    "description": "Operation: Write a multiple-choice comprehension question and its answer.\nInputs: Article text.\nOutput: Question, four labeled options, and the correct answer letter.\n\nPublic task dataset/subset: race/high\n\nPublic template name: Write a multi-choice question for the following article\n\nPublic-template input instruction (unrendered placeholders):\nWrite a multi-choice question for the following article:\nArticle: {{article}}\n\nPublic-template output expression (unrendered placeholders):\nQuestion: \n{{question}}\nOptions:\n{{\"A\"}} {{options.0}}\n{{\"B\"}} {{options.1}}\n{{\"C\"}} {{options.2}}\n{{\"D\"}} {{options.3}}\nAnswer:\n{{answer}}"
+  },
+  "expert_163": {
+    "expert_id": "expert_163",
+    "description": "Operation: Write a question for supplied article-based options and answer.\nInputs: Article, four options and a supplied correct answer.\nOutput: Question text.\n\nPublic task dataset/subset: race/high\n\nPublic template name: Write a multi-choice question (options given)\n\nPublic-template input instruction (unrendered placeholders):\nWrite a multi-choice question for the following article, with the given choices and answer:\nArticle: {{article}}\nOptions:\n{{\"A\"}} {{options.0}}\n{{\"B\"}} {{options.1}}\n{{\"C\"}} {{options.2}}\n{{\"D\"}} {{options.3}}\nAnswer:\n{{answer}} {{ [options.0,options.1,options.2,options.3][{\"A\":0,\"B\":1,\"C\":2,\"D\":3}[answer]] }}\nQuestion:\n\nPublic-template output expression (unrendered placeholders):\n{{question}}"
+  },
+  "expert_164": {
+    "expert_id": "expert_164",
+    "description": "Operation: Verify a proposed answer to a question about an article.\nInputs: Article, question and a proposed answer.\nOutput: Yes or No.\n\nPublic task dataset/subset: race/middle\n\nPublic template name: Is this the right answer\n\nPublic-template input instruction (unrendered placeholders):\n{% set candidate = [\"A\", \"B\", \"C\", \"D\"] | choice %}\nArticle: {{article}}\nQuestion: {{question}}\nYes or no, is the answer \"{{ [options.0,options.1,options.2,options.3][{\"A\":0,\"B\":1,\"C\":2,\"D\":3}[candidate]] }}\"?\n\nPublic-template output expression (unrendered placeholders):\n{% if candidate == answer %}\nYes\n{% else %}\nNo\n{% endif %}\n\nPublic-template answer choices: Yes ||| No"
+  },
+  "expert_165": {
+    "expert_id": "expert_165",
+    "description": "Operation: Answer a question using an article.\nInputs: Article and question.\nOutput: Answer text.\n\nPublic task dataset/subset: race/middle\n\nPublic template name: Read the article and answer the question (no option)\n\nPublic-template input instruction (unrendered placeholders):\nRead the following article and answer the question.\nArticle: {{article}}\nQuestion: {{question}}\nAnswer:\n\nPublic-template output expression (unrendered placeholders):\n{{ answer_choices[{\"A\":0,\"B\":1,\"C\":2,\"D\":3}[answer]] }}\n\nPublic-template answer choices: {{ options | join(\"|||\") }}"
+  },
+  "expert_166": {
+    "expert_id": "expert_166",
+    "description": "Operation: Select the answer to a multiple-choice article-comprehension question.\nInputs: Article, question and four answer choices.\nOutput: An option letter A, B, C or D.\n\nPublic task dataset/subset: race/middle\n\nPublic template name: Select the best answer\n\nPublic-template input instruction (unrendered placeholders):\nRead the article and select the best answer.\nArticle: {{article}}\nQuestion: {{question}}\nOptions: {{\"A\"}}: {{options.0}}\n{{\"B\"}}: {{options.1}}\n{{\"C\"}}: {{options.2}}\n{{\"D\"}}: {{options.3}}\n\nPublic-template output expression (unrendered placeholders):\n{{answer}}\n\nPublic-template answer choices: A ||| B ||| C ||| D"
+  },
+  "expert_167": {
+    "expert_id": "expert_167",
+    "description": "Operation: Select the answer to a multiple-choice article-comprehension question.\nInputs: Article, question and four answer choices.\nOutput: The selected option text.\n\nPublic task dataset/subset: race/middle\n\nPublic template name: Select the best answer (generate span)\n\nPublic-template input instruction (unrendered placeholders):\nRead the following article and select the best answer.\nArticle: {{article}}\nQuestion: {{question}}\n- {{answer_choices | join(\"\\n- \")}}\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[{\"A\":0,\"B\":1,\"C\":2,\"D\":3}[answer]]}}\n\nPublic-template answer choices: {{ options | join(\"|||\") }}"
+  },
+  "expert_168": {
+    "expert_id": "expert_168",
+    "description": "Operation: Select the answer to a multiple-choice article-comprehension question.\nInputs: Article, question and four answer choices.\nOutput: An option letter A, B, C or D.\n\nPublic task dataset/subset: race/middle\n\nPublic template name: Select the best answer (no instructions)\n\nPublic-template input instruction (unrendered placeholders):\n{{article}}\n{{question}}\n{{\"A)\"}} {{options.0}}\n{{\"B)\"}} {{options.1}}\n{{\"C)\"}} {{options.2}}\n{{\"D)\"}} {{options.3}}\n\nPublic-template output expression (unrendered placeholders):\n{{answer}}\n\nPublic-template answer choices: A ||| B ||| C ||| D"
+  },
+  "expert_169": {
+    "expert_id": "expert_169",
+    "description": "Operation: Select the answer to a multiple-choice article-comprehension question.\nInputs: Article, question and four answer choices.\nOutput: An option letter A, B, C or D.\n\nPublic task dataset/subset: race/middle\n\nPublic template name: Taking a test\n\nPublic-template input instruction (unrendered placeholders):\nI'm taking a test and have to guess the right answer to the question after the article.\nArticle: {{article}}\nQuestion: {{question}}\nOptions: {{\"A\"}}: {{options.0}}\n{{\"B\"}}: {{options.1}}\n{{\"C\"}}: {{options.2}}\n{{\"D\"}}: {{options.3}}\n\nPublic-template output expression (unrendered placeholders):\n{{answer}}\n\nPublic-template answer choices: A ||| B ||| C ||| D"
+  },
+  "expert_170": {
+    "expert_id": "expert_170",
+    "description": "Operation: Write a multiple-choice comprehension question and its answer.\nInputs: Article text.\nOutput: Question, four labeled options, and the correct answer letter.\n\nPublic task dataset/subset: race/middle\n\nPublic template name: Write a multi-choice question for the following article\n\nPublic-template input instruction (unrendered placeholders):\nWrite a multi-choice question for the following article:\nArticle: {{article}}\n\nPublic-template output expression (unrendered placeholders):\nQuestion: \n{{question}}\nOptions:\n{{\"A\"}} {{options.0}}\n{{\"B\"}} {{options.1}}\n{{\"C\"}} {{options.2}}\n{{\"D\"}} {{options.3}}\nAnswer:\n{{answer}}"
+  },
+  "expert_171": {
+    "expert_id": "expert_171",
+    "description": "Operation: Write a question for supplied article-based options and answer.\nInputs: Article, four options and a supplied correct answer.\nOutput: Question text.\n\nPublic task dataset/subset: race/middle\n\nPublic template name: Write a multi-choice question (options given)\n\nPublic-template input instruction (unrendered placeholders):\nWrite a multi-choice question for the following article, with the given choices and answer:\nArticle: {{article}}\nOptions:\n{{\"A\"}} {{options.0}}\n{{\"B\"}} {{options.1}}\n{{\"C\"}} {{options.2}}\n{{\"D\"}} {{options.3}}\nAnswer:\n{{answer}} {{ [options.0,options.1,options.2,options.3][{\"A\":0,\"B\":1,\"C\":2,\"D\":3}[answer]] }}\nQuestion:\n\nPublic-template output expression (unrendered placeholders):\n{{question}}"
+  },
+  "expert_172": {
+    "expert_id": "expert_172",
+    "description": "Operation: Answer a question about a described situation using background knowledge supplied in the request.\nInputs: Situation and question; supporting background paragraph.\nOutput: Answer text.\n\nPublic task dataset/subset: ropes\n\nPublic template name: background_new_situation_answer\n\nPublic-template input instruction (unrendered placeholders):\n{% if answers.text %}\nI can use this background: {{background}}\n\nNow, I have a new situation: {{situation}}\n\nAnswer this question please: {{question}}\n\nPublic-template output expression (unrendered placeholders):\n{{ answers.text | choice }}\n{% endif %}"
+  },
+  "expert_173": {
+    "expert_id": "expert_173",
+    "description": "Operation: Answer a question about a described situation using background knowledge supplied in the request.\nInputs: Situation and question; supporting background paragraph.\nOutput: Answer text.\n\nPublic task dataset/subset: ropes\n\nPublic template name: background_situation_middle\n\nPublic-template input instruction (unrendered placeholders):\n{% if answers.text %}\nYou are given a new situation: {{situation}}\n\nand a hint : {{background}}\n\nPlease answer this question : {{question}}\n\nPublic-template output expression (unrendered placeholders):\n{{ answers.text | choice }}\n{% endif %}"
+  },
+  "expert_174": {
+    "expert_id": "expert_174",
+    "description": "Operation: Answer a question about a described situation using background knowledge supplied in the request.\nInputs: Situation and question; supporting background paragraph.\nOutput: Answer text.\n\nPublic task dataset/subset: ropes\n\nPublic template name: given_background_situation\n\nPublic-template input instruction (unrendered placeholders):\n{% if answers.text %}\nGiven the background: {{background}}\n\nand the situation: {{situation}}\n\nAnswer the following question: {{question}}\n\nPublic-template output expression (unrendered placeholders):\n{{ answers.text | choice }}\n{% endif %}"
+  },
+  "expert_175": {
+    "expert_id": "expert_175",
+    "description": "Operation: Answer a question about a described situation using background knowledge supplied in the request.\nInputs: Situation and question; supporting background paragraph.\nOutput: Answer text.\n\nPublic task dataset/subset: ropes\n\nPublic template name: new_situation_background_answer\n\nPublic-template input instruction (unrendered placeholders):\n{% if answers.text %}\nI have a new situation: {{situation}}\n\nBut I can use this background: {{background}}\n\nWhat is an answer for this question: {{question}}\n\nPublic-template output expression (unrendered placeholders):\n{{ answers.text | choice }}\n{% endif %}"
+  },
+  "expert_176": {
+    "expert_id": "expert_176",
+    "description": "Operation: Answer a question about a described situation using background knowledge supplied in the request.\nInputs: Situation and question; supporting background paragraph.\nOutput: Answer text.\n\nPublic task dataset/subset: ropes\n\nPublic template name: plain_background_situation\n\nPublic-template input instruction (unrendered placeholders):\n{% if answers.text %}\n{{ background }}\n\n{{ situation }}\n\n{{ question }}\n\nPublic-template output expression (unrendered placeholders):\n{{ answers.text | choice }}\n{% endif %}"
+  },
+  "expert_177": {
+    "expert_id": "expert_177",
+    "description": "Operation: Answer a question about a described situation using background knowledge supplied in the request.\nInputs: Situation and question; supporting background paragraph.\nOutput: Answer text.\n\nPublic task dataset/subset: ropes\n\nPublic template name: plain_bottom_hint\n\nPublic-template input instruction (unrendered placeholders):\n{% if answers.text %}\n{{ situation }}\n\n{{ question }}\n\nHint: {{ background }}\n\nPublic-template output expression (unrendered placeholders):\n{{ answers.text | choice}}\n{% endif %}"
+  },
+  "expert_178": {
+    "expert_id": "expert_178",
+    "description": "Operation: Answer a question about a described situation.\nInputs: Situation and question.\nOutput: Answer text.\n\nPublic task dataset/subset: ropes\n\nPublic template name: plain_no_background\n\nPublic-template input instruction (unrendered placeholders):\n{% if answers.text %}\n{{ situation }}\n\n{{ question }}\n\nPublic-template output expression (unrendered placeholders):\n{{ answers.text | choice }}\n{% endif %}"
+  },
+  "expert_179": {
+    "expert_id": "expert_179",
+    "description": "Operation: Answer a question about a described situation using background knowledge supplied in the request.\nInputs: Situation and question; supporting background paragraph.\nOutput: Answer text.\n\nPublic task dataset/subset: ropes\n\nPublic template name: prompt_beginning\n\nPublic-template input instruction (unrendered placeholders):\n{% if answers.text %}\nPlease answer correctly the following question related to the paragraph below. \n\n{{ question }}\n\n{{ situation }}\n\nHint: {{ background }}\n\nPublic-template output expression (unrendered placeholders):\n{{ answers.text | choice }}\n{% endif %}"
+  },
+  "expert_180": {
+    "expert_id": "expert_180",
+    "description": "Operation: Answer a question about a described situation using background knowledge supplied in the request.\nInputs: Situation and question; supporting background paragraph.\nOutput: Answer text.\n\nPublic task dataset/subset: ropes\n\nPublic template name: prompt_bottom_hint_beginning\n\nPublic-template input instruction (unrendered placeholders):\n{% if answers.text %}\nBackground: {{ background }}\n\nParagraph: {{ situation }}\n\nGiven the paragraph above, please answer correctly the following question: {{ question }}\n\nPublic-template output expression (unrendered placeholders):\n{{ answers.text | choice }}\n{% endif %}"
+  },
+  "expert_181": {
+    "expert_id": "expert_181",
+    "description": "Operation: Answer a question about a described situation.\nInputs: Situation and question.\nOutput: Answer text.\n\nPublic task dataset/subset: ropes\n\nPublic template name: prompt_bottom_no_hint\n\nPublic-template input instruction (unrendered placeholders):\n{% if answers.text %}\n{{ situation }}\n\nGiven the paragraph above, please answer correctly the following question: \n\n{{ question }}\n\nPublic-template output expression (unrendered placeholders):\n{{ answers.text | choice }}\n{% endif %}"
+  },
+  "expert_182": {
+    "expert_id": "expert_182",
+    "description": "Operation: Answer a question about a described situation using background knowledge supplied in the request.\nInputs: Situation and question; supporting background paragraph.\nOutput: Answer text.\n\nPublic task dataset/subset: ropes\n\nPublic template name: prompt_mix\n\nPublic-template input instruction (unrendered placeholders):\n{% if answers.text %}\n{{ situation }}\n\nGiven the paragraph above, please answer correctly the following question: \n\n{{ question }}\n\nHint: {{ background }}\n\nPublic-template output expression (unrendered placeholders):\n{{ answers.text | choice }}\n{% endif %}"
+  },
+  "expert_183": {
+    "expert_id": "expert_183",
+    "description": "Operation: Answer a question about a described situation using background knowledge supplied in the request.\nInputs: Situation and question; supporting background paragraph.\nOutput: Answer text.\n\nPublic task dataset/subset: ropes\n\nPublic template name: read_background_situation\n\nPublic-template input instruction (unrendered placeholders):\n{% if answers.text %}\nI read this background article the other day: {{background}}\n\nI am facing a new situation today: {{situation}}\n\nUsing the knowledge I acquired from the background article, how should I answer correctly the following question regarding my new situation: {{question}}\n\nPublic-template output expression (unrendered placeholders):\n{{ answers.text | choice }}\n{% endif %}"
+  },
+  "expert_185": {
+    "expert_id": "expert_185",
+    "description": "Operation: Answer a science question using a supporting paragraph.\nInputs: Question, supporting paragraph.\nOutput: Answer text.\n\nPublic task dataset/subset: sciq\n\nPublic template name: Direct Question\n\nPublic-template input instruction (unrendered placeholders):\nAnswer the following question given this paragraph: \n\n{{support}}\n\n\nQ: {{question}}\n\n\nA:\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[3]}}\n\nPublic-template answer choices: {{distractor1}} ||| {{distractor2}} ||| {{distractor3}} ||| {{correct_answer}}"
+  },
+  "expert_186": {
+    "expert_id": "expert_186",
+    "description": "Operation: Answer a science question from the question text.\nInputs: Question.\nOutput: Answer text.\n\nPublic task dataset/subset: sciq\n\nPublic template name: Direct Question (Closed Book)\n\nPublic-template input instruction (unrendered placeholders):\nQ: {{question}}\n\n\nA:\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[3]}}\n\nPublic-template answer choices: {{distractor1}} ||| {{distractor2}} ||| {{distractor3}} ||| {{correct_answer}}"
+  },
+  "expert_187": {
+    "expert_id": "expert_187",
+    "description": "Operation: Answer a science question using a supporting paragraph.\nInputs: Question, supporting paragraph, and four answer-choice texts.\nOutput: The selected option text.\n\nPublic task dataset/subset: sciq\n\nPublic template name: Multiple Choice\n\nPublic-template input instruction (unrendered placeholders):\n{% set order = [[0, 1, 2, 3], [0, 1, 3, 2], [0, 2, 1, 3], [0, 2, 3, 1], [0, 3, 1, 2], [0, 3, 2, 1],\n                             [1, 0, 2, 3], [1, 0, 3, 2], [1, 2, 0, 3], [1, 2, 3, 0], [1, 3, 0, 2], [1, 3, 2, 0],\n                             [2, 1, 0, 3], [2, 1, 0, 2], [2, 0, 1, 3], [2, 0, 3, 1], [2, 3, 1, 0], [2, 3, 0, 1],\n                             [3, 1, 2, 0], [3, 1, 0, 2], [3, 2, 1, 0], [3, 2, 0, 1], [3, 0, 1, 2], [3, 0, 2, 1]] | choice %}\nAnswer the following question given this paragraph: \n\n{{support}}\n\n\nQ: {{question}}\n\n Choices:\n\n- {{ answer_choices[order[0]] }}\n\n- {{ answer_choices[order[1]] }}\n\n- {{ answer_choices[order[2]] }}\n\n- {{ answer_choices[order[3]] }}\n\nA:\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[3]}}\n\nPublic-template answer choices: {{distractor1}} ||| {{distractor2}} ||| {{distractor3}} ||| {{correct_answer}}"
+  },
+  "expert_188": {
+    "expert_id": "expert_188",
+    "description": "Operation: Answer a science question from the question text.\nInputs: Question, and four answer-choice texts.\nOutput: The selected option text.\n\nPublic task dataset/subset: sciq\n\nPublic template name: Multiple Choice (Closed Book)\n\nPublic-template input instruction (unrendered placeholders):\n{% set order = [[0, 1, 2, 3], [0, 1, 3, 2], [0, 2, 1, 3], [0, 2, 3, 1], [0, 3, 1, 2], [0, 3, 2, 1],\n                             [1, 0, 2, 3], [1, 0, 3, 2], [1, 2, 0, 3], [1, 2, 3, 0], [1, 3, 0, 2], [1, 3, 2, 0],\n                             [2, 1, 0, 3], [2, 1, 0, 2], [2, 0, 1, 3], [2, 0, 3, 1], [2, 3, 1, 0], [2, 3, 0, 1],\n                             [3, 1, 2, 0], [3, 1, 0, 2], [3, 2, 1, 0], [3, 2, 0, 1], [3, 0, 1, 2], [3, 0, 2, 1]] | choice %}\nQ: {{question}}\n\n\n Choices:\n\n- {{ answer_choices[order[0]] }}\n\n- {{ answer_choices[order[1]] }}\n\n- {{ answer_choices[order[2]] }}\n\n- {{ answer_choices[order[3]] }}\n\nA:\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[3]}}\n\nPublic-template answer choices: {{distractor1}} ||| {{distractor2}} ||| {{distractor3}} ||| {{correct_answer}}"
+  },
+  "expert_189": {
+    "expert_id": "expert_189",
+    "description": "Operation: Answer a science question using a supporting paragraph.\nInputs: Question, supporting paragraph, and four answer-choice texts.\nOutput: The selected option text.\n\nPublic task dataset/subset: sciq\n\nPublic template name: Multiple Choice Question First\n\nPublic-template input instruction (unrendered placeholders):\n{% set order = [[0, 1, 2, 3], [0, 1, 3, 2], [0, 2, 1, 3], [0, 2, 3, 1], [0, 3, 1, 2], [0, 3, 2, 1],\n                             [1, 0, 2, 3], [1, 0, 3, 2], [1, 2, 0, 3], [1, 2, 3, 0], [1, 3, 0, 2], [1, 3, 2, 0],\n                             [2, 1, 0, 3], [2, 1, 0, 2], [2, 0, 1, 3], [2, 0, 3, 1], [2, 3, 1, 0], [2, 3, 0, 1],\n                             [3, 1, 2, 0], [3, 1, 0, 2], [3, 2, 1, 0], [3, 2, 0, 1], [3, 0, 1, 2], [3, 0, 2, 1]] | choice %}\nQ: {{question}}\n\n\nRead this paragraph and choose the correct option from the provided answers:\n\n{{support}}\n\n Choices:\n\n- {{ answer_choices[order[0]] }}\n\n- {{ answer_choices[order[1]] }}\n\n- {{ answer_choices[order[2]] }}\n\n- {{ answer_choices[order[3]] }}\n\n\nA:\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[3]}}\n\nPublic-template answer choices: {{distractor1}} ||| {{distractor2}} ||| {{distractor3}} ||| {{correct_answer}}"
+  },
+  "expert_192": {
+    "expert_id": "expert_192",
+    "description": "Operation: Check whether a proposed answer fits a social situation and question.\nInputs: Social context, question and proposed answer.\nOutput: Yes or No.\n\nPublic task dataset/subset: social_i_qa\n\nPublic template name: Check if a random answer is valid or not\n\nPublic-template input instruction (unrendered placeholders):\n{% set random_answer_id = range(0,2) | choice%}\n{% set answers = [answerA, answerB, answerC] %}\n{{context}}\n\nGiven the question \"{{question}}\", is \"{{answers[random_answer_id]}}\" a valid answer?\n\nPublic-template output expression (unrendered placeholders):\n{% if (label | int) - 1 == random_answer_id %}\n    Yes\n{% else %}\n    No\n{% endif %}\n\nPublic-template answer choices: Yes ||| No"
+  },
+  "expert_193": {
+    "expert_id": "expert_193",
+    "description": "Operation: Answer a question about a social situation, intentions or consequences.\nInputs: Social context and question.\nOutput: Answer text.\n\nPublic task dataset/subset: social_i_qa\n\nPublic template name: Generate answer\n\nPublic-template input instruction (unrendered placeholders):\n{{context}}\n\nGiven the context: {{question}}\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[label | int - 1]}}\n\nPublic-template answer choices: {{answerA}} ||| {{answerB}} ||| {{answerC}}"
+  },
+  "expert_194": {
+    "expert_id": "expert_194",
+    "description": "Operation: Generate a social-reasoning question for a supplied answer.\nInputs: Social context and the supplied answer.\nOutput: Question text.\n\nPublic task dataset/subset: social_i_qa\n\nPublic template name: Generate the question from the answer\n\nPublic-template input instruction (unrendered placeholders):\n{{context}}\n\nGiven that the answer to a question is \"{{{\"1\": answerA, \"2\": answerB, \"3\": answerC}[label]}}\", what is the question?\n\nPublic-template output expression (unrendered placeholders):\n{{question}}"
+  },
+  "expert_195": {
+    "expert_id": "expert_195",
+    "description": "Operation: Answer a question about a social situation, intentions or consequences.\nInputs: Social context and question.\nOutput: Answer text.\n\nPublic task dataset/subset: social_i_qa\n\nPublic template name: I was wondering\n\nPublic-template input instruction (unrendered placeholders):\nI heard that {{context}}\n\nAnd I was wondering {{question}}\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[label | int - 1]}}\n\nPublic-template answer choices: {{answerA}} ||| {{answerB}} ||| {{answerC}}"
+  },
+  "expert_196": {
+    "expert_id": "expert_196",
+    "description": "Operation: Answer a question about a social situation, intentions or consequences.\nInputs: Social context and question; three answer choices.\nOutput: Answer text.\n\nPublic task dataset/subset: social_i_qa\n\nPublic template name: Show choices and generate answer\n\nPublic-template input instruction (unrendered placeholders):\n{{context}}\n\nGiven the context: {{question}}\n\nPossible answers: {{answer_choices | join(\", \")}}\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[label | int - 1]}}\n\nPublic-template answer choices: {{answerA}} ||| {{answerB}} ||| {{answerC}}"
+  },
+  "expert_197": {
+    "expert_id": "expert_197",
+    "description": "Operation: Answer a question about a social situation, intentions or consequences.\nInputs: Social context and question; three answer choices.\nOutput: An option letter A, B or C.\n\nPublic task dataset/subset: social_i_qa\n\nPublic template name: Show choices and generate index\n\nPublic-template input instruction (unrendered placeholders):\nContext: {{context}}\n\nQuestion: {{question}}\n\nWhich one of these answers best answers the question according to the context?\n\nA: {{answerA}}\n\nB: {{answerB}}\n\nC: {{answerC}}\n\nPublic-template output expression (unrendered placeholders):\n{{{\"1\": \"A\", \"2\": \"B\", \"3\": \"C\"}[label]}}\n\nPublic-template answer choices: A ||| B ||| C"
+  },
+  "expert_212": {
+    "expert_id": "expert_212",
+    "description": "Operation: Answer a short factual or general-knowledge question.\nInputs: Question text.\nOutput: Factual answer text.\n\nPublic task dataset/subset: web_questions\n\nPublic template name: get_the_answer\n\nPublic-template input instruction (unrendered placeholders):\nGive me the correct facts to answer this: {{question}}\n\nPublic-template output expression (unrendered placeholders):\n{{answers | choice}}"
+  },
+  "expert_213": {
+    "expert_id": "expert_213",
+    "description": "Operation: Answer a short factual or general-knowledge question.\nInputs: Question text.\nOutput: Factual answer text.\n\nPublic task dataset/subset: web_questions\n\nPublic template name: potential-correct-answer\n\nPublic-template input instruction (unrendered placeholders):\nGive me a possible correct answer to the question \"{{ question }}\"\n\nPublic-template output expression (unrendered placeholders):\n{{ answers | choice }}"
+  },
+  "expert_214": {
+    "expert_id": "expert_214",
+    "description": "Operation: Answer a short factual or general-knowledge question.\nInputs: Question text.\nOutput: Factual answer text.\n\nPublic task dataset/subset: web_questions\n\nPublic template name: question-answer\n\nPublic-template input instruction (unrendered placeholders):\n{{ question|capitalize }}\n\nPublic-template output expression (unrendered placeholders):\n{{ answers | choice }}"
+  },
+  "expert_215": {
+    "expert_id": "expert_215",
+    "description": "Operation: Answer a short factual or general-knowledge question.\nInputs: Question text.\nOutput: Factual answer text.\n\nPublic task dataset/subset: web_questions\n\nPublic template name: short_general_knowledge_q\n\nPublic-template input instruction (unrendered placeholders):\nShort general knowledge question: {{question}}\n\nPublic-template output expression (unrendered placeholders):\n{{answers | choice}}"
+  },
+  "expert_216": {
+    "expert_id": "expert_216",
+    "description": "Operation: Answer a short factual or general-knowledge question.\nInputs: Question text.\nOutput: Factual answer text.\n\nPublic task dataset/subset: web_questions\n\nPublic template name: whats_the_answer\n\nPublic-template input instruction (unrendered placeholders):\nWhat's the answer to that question: {{question}}\n\nPublic-template output expression (unrendered placeholders):\n{{answers | choice}}"
+  },
+  "expert_217": {
+    "expert_id": "expert_217",
+    "description": "Operation: Extract requested biographical attributes from a biography.\nInputs: Person name, requested attribute names and biography text.\nOutput: A list of attribute-value statements.\n\nPublic task dataset/subset: wiki_bio\n\nPublic template name: comprehension\n\nPublic-template input instruction (unrendered placeholders):\nRead the bio below and try to give details on {{input_text[\"context\"]}}'s: \n{% for n in range (input_text[\"table\"][\"column_header\"]|length) %} {% if input_text[\"table\"][\"column_header\"][n] != \"article_title\" %}\n- {{ input_text[\"table\"][\"column_header\"][n].replace(\"_\",\" \") }} \n{% endif %} {% endfor %}\n\nBio: {{target_text}}\n\nPublic-template output expression (unrendered placeholders):\n{% for n in range (input_text[\"table\"][\"column_header\"]|length) %}\n{% if input_text[\"table\"][\"column_header\"][n] != \"article_title\" %}\n- {{ input_text[\"table\"][\"column_header\"][n].replace(\"_\",\" \") }} is {{ input_text[\"table\"][\"content\"][n] }}\n{% endif %}\n{% endfor %}"
+  },
+  "expert_218": {
+    "expert_id": "expert_218",
+    "description": "Operation: Identify a person from biographical attributes.\nInputs: Biographical attribute-value statements.\nOutput: Person name.\n\nPublic task dataset/subset: wiki_bio\n\nPublic template name: guess_person\n\nPublic-template input instruction (unrendered placeholders):\n{% for n in range (input_text[\"table\"][\"column_header\"]|length) %}\n{% if input_text[\"table\"][\"column_header\"][n] != \"article_title\" and input_text[\"table\"][\"column_header\"][n] !=\"name\" %}\n- {{ input_text[\"table\"][\"column_header\"][n].replace(\"_\",\" \") }} is {{ input_text[\"table\"][\"content\"][n] }}\n{% endif %}\n{% endfor %}\n\nGiven the details above, guess who could this information be about.\n\nPublic-template output expression (unrendered placeholders):\n{{input_text[\"context\"]}}"
+  },
+  "expert_219": {
+    "expert_id": "expert_219",
+    "description": "Operation: Extract key biographical facts from a biography.\nInputs: Person name and biography text.\nOutput: A list of attribute-value statements.\n\nPublic task dataset/subset: wiki_bio\n\nPublic template name: key_content\n\nPublic-template input instruction (unrendered placeholders):\nWhat key details about {{input_text[\"context\"]}} can be extracted from the following bio?\n\nBio: {{target_text}}\n\nPublic-template output expression (unrendered placeholders):\n{% for n in range (input_text[\"table\"][\"column_header\"]|length) %}\n{% if input_text[\"table\"][\"column_header\"][n] != \"article_title\" %}\n- {{ input_text[\"table\"][\"column_header\"][n].replace(\"_\",\" \") }} is {{ input_text[\"table\"][\"content\"][n] }}\n{% endif %}\n{% endfor %}"
+  },
+  "expert_220": {
+    "expert_id": "expert_220",
+    "description": "Operation: Identify types of biographical information present in a biography.\nInputs: Person name and biography text.\nOutput: A list of attribute names, rather than their values.\n\nPublic task dataset/subset: wiki_bio\n\nPublic template name: what_content\n\nPublic-template input instruction (unrendered placeholders):\nWhat type of details about {{input_text[\"context\"]}} can be gathered from the following bio?\n\nBio: {{target_text}}\n\nPublic-template output expression (unrendered placeholders):\n{% for n in range (input_text[\"table\"][\"column_header\"]|length) %}\n{% if input_text[\"table\"][\"column_header\"][n] != \"article_title\" %}\n- {{ input_text[\"table\"][\"column_header\"][n].replace(\"_\",\" \") }} \n{% endif %}\n{% endfor %}"
+  },
+  "expert_221": {
+    "expert_id": "expert_221",
+    "description": "Operation: Write a short biography from structured facts.\nInputs: Person name and biographical attribute-value facts.\nOutput: A natural-language biography.\n\nPublic task dataset/subset: wiki_bio\n\nPublic template name: who\n\nPublic-template input instruction (unrendered placeholders):\nFacts:\n{% for n in range (input_text[\"table\"][\"column_header\"]|length) %}\n{% if input_text[\"table\"][\"column_header\"][n] != \"article_title\" %}\n- {{input_text[\"table\"][\"column_header\"][n].replace(\"_\",\" \") }}: {{input_text[\"table\"][\"content\"][n] }}\n{% endif %}\n{% endfor %}\nBased on these bullet points, write a short biography describing the life of {{input_text[\"context\"]}}.\n\nPublic-template output expression (unrendered placeholders):\n{{target_text}}"
+  },
+  "expert_222": {
+    "expert_id": "expert_222",
+    "description": "Operation: Find an object entity connected to a subject by a relation across passages.\nInputs: Supporting passages, subject entity and relation; candidate object entities.\nOutput: Object entity text.\n\nPublic task dataset/subset: wiki_hop/original\n\nPublic template name: choose_best_object_affirmative_1\n\nPublic-template input instruction (unrendered placeholders):\nInformation:\n{% for support in supports %}\n- {{ support }}\n{% endfor %}\n\n{% set question_split = question.split(' ') %}\nGiven the information above, choose from the list below the object entity that exhibits the relation '{{ question_split[0] | replace(\"_\", \" \")}}' with the subject '{{ question_split[1:] | join(\" \")}}'.\n\nChoices:\n- {{answer_choices | join(\"\\n - \") }}\n\nPublic-template output expression (unrendered placeholders):\n{{answer}}\n\nPublic-template answer choices: {{candidates | join(\"|||\")}}"
+  },
+  "expert_223": {
+    "expert_id": "expert_223",
+    "description": "Operation: Find an object entity connected to a subject by a relation across passages.\nInputs: Supporting passages, subject entity and relation; candidate object entities.\nOutput: Object entity text.\n\nPublic task dataset/subset: wiki_hop/original\n\nPublic template name: choose_best_object_affirmative_2\n\nPublic-template input instruction (unrendered placeholders):\nInformation:\n{% for support in supports %}\n- {{ support }}\n{% endfor %}\n\n{% set question_split = question.split(' ') %}\nAfter reading the paragraphs above, choose the best answer for the entity that related to '{{ question_split[1:] | join(\" \")}}' with the relationship of '{{ question_split[0] | replace(\"_\", \" \")}}'.\n\nChoices:\n- {{answer_choices | join(\"\\n - \") }}\n\nPublic-template output expression (unrendered placeholders):\n{{answer}}\n\nPublic-template answer choices: {{candidates | join(\"|||\")}}"
+  },
+  "expert_224": {
+    "expert_id": "expert_224",
+    "description": "Operation: Find an object entity connected to a subject by a relation across passages.\nInputs: Supporting passages, subject entity and relation; candidate object entities.\nOutput: Object entity text.\n\nPublic task dataset/subset: wiki_hop/original\n\nPublic template name: choose_best_object_affirmative_3\n\nPublic-template input instruction (unrendered placeholders):\nInformation:\n{% for support in supports %}\n- {{ support }}\n{% endfor %}\n\n{% set question_split = question.split(' ') %}\nAfter reading the paragraphs above, we are interested in knowing the entity with which '{{ question_split[1:] | join(\" \")}}' exhibits the relationship of '{{ question_split[0] | replace(\"_\", \" \")}}'. Find the answer from the choices below.\n\nChoices:\n- {{answer_choices | join(\"\\n - \") }}\n\nPublic-template output expression (unrendered placeholders):\n{{answer}}\n\nPublic-template answer choices: {{candidates | join(\"|||\")}}"
+  },
+  "expert_225": {
+    "expert_id": "expert_225",
+    "description": "Operation: Find an object entity connected to a subject by a relation across passages.\nInputs: Supporting passages, subject entity and relation; candidate object entities.\nOutput: Object entity text.\n\nPublic task dataset/subset: wiki_hop/original\n\nPublic template name: choose_best_object_interrogative_1\n\nPublic-template input instruction (unrendered placeholders):\nInformation:\n{% for support in supports %}\n- {{ support }}\n{% endfor %}\n\n{% set question_split = question.split(' ') %}\nWhat object entity has the relation of '{{ question_split[0] | replace(\"_\", \" \")}}' with the subject '{{ question_split[1:] | join(\" \")}}'? \n\nChoices:\n- {{answer_choices | join(\"\\n - \") }}\n\nPublic-template output expression (unrendered placeholders):\n{{answer}}\n\nPublic-template answer choices: {{candidates | join(\"|||\")}}"
+  },
+  "expert_226": {
+    "expert_id": "expert_226",
+    "description": "Operation: Find an object entity connected to a subject by a relation across passages.\nInputs: Supporting passages, subject entity and relation; candidate object entities.\nOutput: Object entity text.\n\nPublic task dataset/subset: wiki_hop/original\n\nPublic template name: choose_best_object_interrogative_2\n\nPublic-template input instruction (unrendered placeholders):\nInformation:\n{% for support in supports %}\n- {{ support }}\n{% endfor %}\n\n{% set question_split = question.split(' ') %}\n'{{ question_split[1:] | join(\" \")}}' is related to which object entity through the relation of '{{ question_split[0] | replace(\"_\", \" \")}}'?\n\nChoices:\n- {{answer_choices | join(\"\\n - \") }}\n\nPublic-template output expression (unrendered placeholders):\n{{answer}}\n\nPublic-template answer choices: {{candidates | join(\"|||\")}}"
+  },
+  "expert_227": {
+    "expert_id": "expert_227",
+    "description": "Operation: Identify the relation connecting two entities using supporting passages.\nInputs: Supporting passages, subject entity and object entity.\nOutput: Relation name.\n\nPublic task dataset/subset: wiki_hop/original\n\nPublic template name: explain_relation\n\nPublic-template input instruction (unrendered placeholders):\nInformation:\n{% for support in supports %}\n- {{ support }}\n{% endfor %}\n\n{% set question_split = question.split(' ') %}\nWhat is the relationship between '{{ question_split[1:] | join(\" \")}}' and '{{answer}}'?\n\nPublic-template output expression (unrendered placeholders):\n{{ question_split[0] | replace(\"_\", \" \") }}"
+  },
+  "expert_228": {
+    "expert_id": "expert_228",
+    "description": "Operation: Find an object entity connected to a subject by a relation across passages.\nInputs: Supporting passages, subject entity and relation.\nOutput: Object entity text.\n\nPublic task dataset/subset: wiki_hop/original\n\nPublic template name: generate_object\n\nPublic-template input instruction (unrendered placeholders):\nInformation:\n{% for support in supports %}\n- {{ support }}\n{% endfor %}\n\n{% set question_split = question.split(' ') %}\nWhat entity does '{{ question_split[1:] | join(\" \")}}' has the relation '{{ question_split[0] | replace(\"_\", \" \") }}' with?\n\nPublic-template output expression (unrendered placeholders):\n{{answer}}"
+  },
+  "expert_229": {
+    "expert_id": "expert_229",
+    "description": "Operation: Find a subject entity for a given relation and object.\nInputs: Supporting passages, relation and object entity.\nOutput: Subject entity text.\n\nPublic task dataset/subset: wiki_hop/original\n\nPublic template name: generate_subject\n\nPublic-template input instruction (unrendered placeholders):\nInformation:\n{% for support in supports %}\n- {{ support }}\n{% endfor %}\n\n{% set question_split = question.split(' ') %}\nGiven the paragraphs above, decide what entity has the relation '{{ question_split[0] | replace(\"_\", \" \") }}' with '{{answer}}'.\n\nPublic-template output expression (unrendered placeholders):\n{{ question_split[1:] | join(\" \")}}"
+  },
+  "expert_230": {
+    "expert_id": "expert_230",
+    "description": "Operation: Find a subject-object pair connected by a given relation.\nInputs: Supporting passages and relation.\nOutput: Subject entity, followed by a comma and object entity.\n\nPublic task dataset/subset: wiki_hop/original\n\nPublic template name: generate_subject_and_object\n\nPublic-template input instruction (unrendered placeholders):\nInformation:\n{% for support in supports %}\n- {{ support }}\n{% endfor %}\n\n{% set question_split = question.split(' ') %}\nGiven the information, choose the subject and object entities that have the relation of '{{ question_split[0] | replace(\"_\", \" \") }}'.\n\nPublic-template output expression (unrendered placeholders):\n{{ question_split[1:] | join(\" \") }} , {{answer}}"
+  },
+  "expert_231": {
+    "expert_id": "expert_231",
+    "description": "Operation: Judge whether a proposed answer correctly answers a question.\nInputs: Question and proposed answer; document title.\nOutput: One label: No, Yes.\n\nPublic task dataset/subset: wiki_qa\n\nPublic template name: Decide_good_answer\n\nPublic-template input instruction (unrendered placeholders):\nThis is a correct answer to the following question about {{document_title}}. Yes or no?\nAnswer: {{answer}}\nQuestion: {{question}}\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[label]}}\n\nPublic-template answer choices: No ||| Yes"
+  },
+  "expert_232": {
+    "expert_id": "expert_232",
+    "description": "Operation: Answer a factual question directly.\nInputs: Question text.\nOutput: Answer text.\n\nPublic task dataset/subset: wiki_qa\n\nPublic template name: Direct Answer to Question\n\nPublic-template input instruction (unrendered placeholders):\n{% if label == 1 %}\nAnswer this question: {{question}}?\n\nPublic-template output expression (unrendered placeholders):\n{{answer}}\n{% endif %}"
+  },
+  "expert_233": {
+    "expert_id": "expert_233",
+    "description": "Operation: Generate a question for a supplied answer and topic.\nInputs: Topic or document title and a supplied answer.\nOutput: Question text.\n\nPublic task dataset/subset: wiki_qa\n\nPublic template name: Generate Question from Topic\n\nPublic-template input instruction (unrendered placeholders):\n{% if label == 1 %}\nGenerate a question about the topic \"{{document_title}}\" whose answer would be: {{answer}}.\n\nPublic-template output expression (unrendered placeholders):\n{{question}}?\n{% endif %}"
+  },
+  "expert_234": {
+    "expert_id": "expert_234",
+    "description": "Operation: Judge whether a proposed answer correctly answers a question.\nInputs: Question and proposed answer.\nOutput: One label: No, Yes.\n\nPublic task dataset/subset: wiki_qa\n\nPublic template name: Is This True?\n\nPublic-template input instruction (unrendered placeholders):\nQuestion: {{question}}?\nWould \"{{answer}}\" be a reasonable answer?\n\nPublic-template output expression (unrendered placeholders):\n{{ answer_choices[label] }}\n\nPublic-template answer choices: No ||| Yes"
+  },
+  "expert_235": {
+    "expert_id": "expert_235",
+    "description": "Operation: Generate a question for a supplied answer and topic.\nInputs: Topic or document title and a supplied answer.\nOutput: Question text.\n\nPublic task dataset/subset: wiki_qa\n\nPublic template name: Jeopardy style\n\nPublic-template input instruction (unrendered placeholders):\n{% if label == 1 %}\nWhat is the question to: \"{{answer}}\"? The topic is {{document_title}}.\n\nPublic-template output expression (unrendered placeholders):\n\"{{question}}?\"\n{% endif %}"
+  },
+  "expert_236": {
+    "expert_id": "expert_236",
+    "description": "Operation: Identify the topic of an answer passage.\nInputs: Answer passage.\nOutput: Topic or document title.\n\nPublic task dataset/subset: wiki_qa\n\nPublic template name: Topic Prediction - Answer Only\n\nPublic-template input instruction (unrendered placeholders):\n{% if label == 1 %}\nDetermine the topic of the passage.\n\"{{answer}}\"\nTopic:\n\nPublic-template output expression (unrendered placeholders):\n{{document_title}}\n{% endif %}"
+  },
+  "expert_237": {
+    "expert_id": "expert_237",
+    "description": "Operation: Identify the topic of a question.\nInputs: Question.\nOutput: Topic or document title.\n\nPublic task dataset/subset: wiki_qa\n\nPublic template name: Topic Prediction - Question Only\n\nPublic-template input instruction (unrendered placeholders):\n{% if label == 1 %}\nDetermine the topic of the question.\nQuestion: \"{{question}}?\"\nTopic:\n\nPublic-template output expression (unrendered placeholders):\n{{document_title}}\n{% endif %}"
+  },
+  "expert_238": {
+    "expert_id": "expert_238",
+    "description": "Operation: Identify the topic of a question-answer pair.\nInputs: Question and answer.\nOutput: Topic or document title.\n\nPublic task dataset/subset: wiki_qa\n\nPublic template name: Topic Prediction - Question and Answer Pair\n\nPublic-template input instruction (unrendered placeholders):\n{% if label == 1 %}\nDetermine the topic of the question-answer pair.\nQuestion: \"{{question}}?\";  Answer: \"{{answer}}\"? Topic:\n\nPublic-template output expression (unrendered placeholders):\n{{document_title}}\n{% endif %}"
+  },
+  "expert_239": {
+    "expert_id": "expert_239",
+    "description": "Operation: Judge whether a proposed answer correctly answers a question.\nInputs: Question and proposed answer.\nOutput: One label: No, Yes.\n\nPublic task dataset/subset: wiki_qa\n\nPublic template name: automatic_system\n\nPublic-template input instruction (unrendered placeholders):\nI am verifying the answers generated by an automatic system to the following question: {{question}}\nSuggested answer: {{answer}}\nShould I validate this answer?\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[label]}}\n\nPublic-template answer choices: No ||| Yes"
+  },
+  "expert_240": {
+    "expert_id": "expert_240",
+    "description": "Operation: Judge whether a proposed answer correctly answers a question.\nInputs: Question and proposed answer.\nOutput: One label: False, True.\n\nPublic task dataset/subset: wiki_qa\n\nPublic template name: exercise\n\nPublic-template input instruction (unrendered placeholders):\nThe exercise is to decide whether the question accepts the proposed suggestion as a correct answer. If yes, write \"{{answer_choices[1]}}\", otherwise write \"{{answer_choices[0]}}\".\nQuestion: {{question}}\nSuggestion: {{answer}}\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[label]}}\n\nPublic-template answer choices: False ||| True"
+  },
+  "expert_241": {
+    "expert_id": "expert_241",
+    "description": "Operation: Judge whether a proposed answer correctly answers a question.\nInputs: Question and proposed answer.\nOutput: One label: No, Yes.\n\nPublic task dataset/subset: wiki_qa\n\nPublic template name: found_on_google\n\nPublic-template input instruction (unrendered placeholders):\nQuestion: {{question}}\nI found the following answer on Google: {{answer}}\nIs that a correct answer? Yes or no.\n\nPublic-template output expression (unrendered placeholders):\n{{answer_choices[label]}}\n\nPublic-template answer choices: No ||| Yes"
+  },
+  "expert_243": {
+    "expert_id": "expert_243",
+    "description": "Operation: Decide whether a perturbation affects a described process.\nInputs: Process steps and perturbation hypothesis.\nOutput: yes or no; both direct and indirect effects count as yes.\n\nPublic task dataset/subset: wiqa\n\nPublic template name: does_the_supposed_perturbation_have_an_effect\n\nPublic-template input instruction (unrendered placeholders):\nProcess:\n\n- {{ question_para_step | join(\"\\n- \") }}\n\nPerturbation hypothesis:\n{{question_stem}}\n\nDoes the supposed perturbation have an effect (direct or indirect) on the process?\n\nPublic-template output expression (unrendered placeholders):\n{{{\"EXOGENOUS_EFFECT\": \"yes\", \"OUTOFPARA_DISTRACTOR\": \"no\", \"INPARA_EFFECT\": \"yes\"}[metadata_question_type]}}\n\nPublic-template answer choices: yes ||| no"
+  },
+  "expert_244": {
+    "expert_id": "expert_244",
+    "description": "Operation: Predict how a perturbation changes an outcome in a process.\nInputs: Process steps and a perturbation question.\nOutput: A (more), B (less), or C (no effect).\n\nPublic task dataset/subset: wiqa\n\nPublic template name: effect_with_label_answer\n\nPublic-template input instruction (unrendered placeholders):\nProcess:\n- {{ question_para_step | join(\"\\n- \")}}\n\nQuestion:\n{{question_stem}}\n\n- {{\"A: more\"}}\n- {{\"B: less\"}}\n- {{\"C: no effect\"}}\n\nPublic-template output expression (unrendered placeholders):\n{{answer_label_as_choice}}\n\nPublic-template answer choices: A ||| B ||| C"
+  },
+  "expert_245": {
+    "expert_id": "expert_245",
+    "description": "Operation: Predict how a perturbation changes an outcome in a process.\nInputs: Process steps and a perturbation question.\nOutput: more, less, or no effect.\n\nPublic task dataset/subset: wiqa\n\nPublic template name: effect_with_string_answer\n\nPublic-template input instruction (unrendered placeholders):\nProcess:\n- {{ question_para_step | join(\"\\n- \")}}\n\nQuestion:\n{{question_stem}}\n\nHow does the supposed perturbation influence the second effect mentioned. Answer by {{\"more, less or no effect\"}}\n\nPublic-template output expression (unrendered placeholders):\n{{answer_label|replace(\"_\", \" \")}}\n\nPublic-template answer choices: {{choices.text | join(\"|||\")}}"
+  },
+  "expert_246": {
+    "expert_id": "expert_246",
+    "description": "Operation: Infer the missing final step of a process.\nInputs: Ordered process steps with the final step omitted.\nOutput: The final step text.\n\nPublic task dataset/subset: wiqa\n\nPublic template name: what_is_the_final_step_of_the_following_process\n\nPublic-template input instruction (unrendered placeholders):\n{% set process_list = question_para_step[:-1] if question_para_step[-1] == \"\" else question_para_step %}\nWhat is the final step of the following process:\n-  {{ process_list[:-1] | join(\"\\n- \") }}\n\nPublic-template output expression (unrendered placeholders):\n{{ process_list | last }}"
+  },
+  "expert_247": {
+    "expert_id": "expert_247",
+    "description": "Operation: Infer the missing first step of a process.\nInputs: Ordered process steps with the first step omitted.\nOutput: The first step text.\n\nPublic task dataset/subset: wiqa\n\nPublic template name: what_is_the_missing_first_step\n\nPublic-template input instruction (unrendered placeholders):\nWhat is the missing first step of the following process:\n\n-  {{ question_para_step[1:] | join(\"\\n- \") }}\n\nPublic-template output expression (unrendered placeholders):\n{{ question_para_step | first }}"
+  },
+  "expert_248": {
+    "expert_id": "expert_248",
+    "description": "Operation: Infer the missing first step of a process.\nInputs: Ordered process steps with the first step omitted.\nOutput: The first step text.\n\nPublic task dataset/subset: wiqa\n\nPublic template name: what_might_be_the_first_step_of_the_process\n\nPublic-template input instruction (unrendered placeholders):\n-  {{ question_para_step[1:] | join(\"\\n- \") }}\n\nWhat might be the first step of the process?\n\nPublic-template output expression (unrendered placeholders):\n{{ question_para_step | first }}"
+  },
+  "expert_249": {
+    "expert_id": "expert_249",
+    "description": "Operation: Infer the missing final step of a process.\nInputs: Ordered process steps with the final step omitted.\nOutput: The final step text.\n\nPublic task dataset/subset: wiqa\n\nPublic template name: what_might_be_the_last_step_of_the_process\n\nPublic-template input instruction (unrendered placeholders):\n{% set process_list = question_para_step[:-1] if question_para_step[-1] == \"\" else question_para_step %}\n-  {{ process_list[:-1] | join(\"\\n- \") }}\n\nWhat might be the last step of the process?\n\nPublic-template output expression (unrendered placeholders):\n{{ process_list | last }}"
+  },
+  "expert_250": {
+    "expert_id": "expert_250",
+    "description": "Operation: Classify a perturbation as directly, indirectly or not affecting a process.\nInputs: Process steps and perturbation hypothesis.\nOutput: directly impacting a step of the process; indirectly impacting a step of the process; or not impacting any step of the process.\nTemplate-specific conditions: The output mapping includes direct, indirect and no-impact cases; the public answer-choice list omits the direct-impact phrase.\n\nPublic task dataset/subset: wiqa\n\nPublic template name: which_of_the_following_is_the_supposed_perturbation\n\nPublic-template input instruction (unrendered placeholders):\nProcess:\n\n- {{ question_para_step | join(\"\\n- \") }}\n\n{{question_stem}}\n\nWhich of the following is the supposed perturbation?\n\n- {{\"directly impacting a step of the process\"}}\n- {{\"indirectly impacting a step of the process\"}}\n- {{\"not impacting any step of the process\"}}\n\nPublic-template output expression (unrendered placeholders):\n{{{\"EXOGENOUS_EFFECT\": \"indirectly impacting a step of the process\", \"OUTOFPARA_DISTRACTOR\": \"not impacting any step of the process\", \"INPARA_EFFECT\": \"directly impacting a step of the process\"}[metadata_question_type]}}\n\nPublic-template answer choices: indirectly impacting a step of the process ||| not impacting any step of the process"
+  }
+}

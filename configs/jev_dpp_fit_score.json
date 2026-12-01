@@ -1,0 +1,14 @@
+{
+  "algorithm": "jev-choice-parameter-dpp-b095-task-format-score-v1",
+  "rho": 16.0,
+  "eta": 1.0,
+  "beta": 0.95,
+  "score_target": "independent task and output-contract suitability; no uniqueness or overlap penalty",
+  "normalization": "s_i / sum_selected(s); individual zero kept; all-zero same-set equal",
+  "composition": "native sum_i w_i B_i A_i; fusion=False; no parameter norm scaling",
+  "provider": "OpenRouter",
+  "base_url": "https://openrouter.ai/api",
+  "model": "typesafe/jev-1.14",
+  "long_context": true,
+  "score_workers": 8
+}

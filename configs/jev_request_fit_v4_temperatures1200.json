@@ -1,0 +1,27 @@
+{
+  "score_model": "typesafe/jev-1.14",
+  "temperatures": [1.0, 1.5, 2.0],
+  "score_workers": 16,
+  "formal_requests_per_temperature": 1200,
+  "families": 20,
+  "unique_selected_targets": 16891,
+  "rho": 16.0,
+  "eta": 1.0,
+  "beta": 0.95,
+  "gpu_policy": "any idle GPU among 0,1,2, no interference with existing jobs",
+  "smoke": {
+    "request_count": 8,
+    "include_maximum_k_and_longest_request": true,
+    "require_all_four_evidence_ceilings": true,
+    "require_exact_cached_replay": true,
+    "require_distinct_scores": true,
+    "rubric_length_controls": 8,
+    "maximum_control_mean_absolute_score_difference": 0.75,
+    "control_failure_action": "stop for semantic-scale review; do not start full scoring or generation"
+  },
+  "generation": {"input_max_tokens": 2048, "max_new_tokens": 256, "do_sample": true, "temperature": 0.6, "top_p": 0.9, "top_k": 50, "eos_token_id": 128001},
+  "delete_experts": false,
+  "uniform_blending": false,
+  "expert_norm_division": false,
+  "conditional_authorization": "Real v4 Score preflight must pass before full new scores and three formal generation arms; no development perturbation or extra seeds in this experiment."
+}

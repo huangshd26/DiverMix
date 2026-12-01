@@ -1,0 +1,7 @@
+.git
+.venv*
+models
+cache
+runs
+runtime
+artifacts
